@@ -698,3 +698,33 @@ document.addEventListener('DOMContentLoaded', () => {
     btnDesktop.addEventListener('click', window.toggleLanguage);
   }
 });
+
+document.addEventListener('DOMContentLoaded', () => {
+  const navLinks = document.querySelectorAll('.nav-link');
+
+  navLinks.forEach(link => {
+    link.addEventListener('click', function() {
+      navLinks.forEach(item => {
+        item.classList.remove('text-blue-600', 'dark:text-blue-600');
+        item.classList.add('text-gray-900', 'dark:text-slate-200');
+      });
+
+      this.classList.remove('text-gray-900', 'dark:text-slate-200');
+      this.classList.add('text-blue-600', 'dark:text-blue-600');
+    });
+  });
+});
+
+gsap.registerPlugin(ScrollTrigger);
+
+gsap.to(".kotak-jejak", {
+    y: -200,
+    rotation: 10,
+    ease: "power1.out",
+    scrollTrigger: {
+        trigger: ".kotak-jejak",
+        start: "top bottom",
+        end: "bottom top",   
+        scrub: 1,          
+    }
+});
