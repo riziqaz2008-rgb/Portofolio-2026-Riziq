@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Chat | Assistant</title>
+    
+    <link rel="stylesheet" href="output.css">
+    <link rel="stylesheet" href="/assets/css/style.css">
+    <link rel="stylesheet" href="/assets/css/boxicons.min.css">
+    <link rel="icon" type="image/png" href="/assets/svg/cursor.svg">
+    <link href="https://cdn.boxicons.com/3.0.7/fonts/basic/boxicons.min.css" rel="stylesheet"/>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+    <link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+      }
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+<body class="dark:bg-neutral-950">
+<nav id="MainNavbar" class="bg-white/80 dark:bg-gray-950/80 backdrop-blur-sm w-full fixed top-0 z-[9999] pointer-events-auto">
+    <div class="w-full lg:max-w-screen-xl mx-auto p-4 pt-8 flex justify-between">
+      <div id="IconSideBar" class="group flex justify-start items-center h-9 my-2 cursor-pointer transition-all ease-in-out">
+        <svg class="group-hover:hidden" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 600" width="500" height="600" style="width: 100%; height: 100%;">
+          <defs><clipPath id="element_clip_hero"><rect width="500" height="600" x="0" y="0"></rect></clipPath></defs>
+          <g clip-path="url(#element_clip_hero)">
+            <g transform="matrix(-1.4576, 0, 0, 1.4576, 265.367, 317.039)"><path fill="#2563eb" d="M124.872,-2.098 C121.933,-31.071 121.463,-58.981 113.863,-83.37 C81.313,-222.739 -107.797,-222.6 -145.633,-84.076 C-201.448,150.349 133.689,84.831 124.872,-2.098z"></path><path fill="#2563eb" d="M-9.994,160.678 C7.798,54.302 -74.528,-129.561 -145.633,-84.076 C-151.149,-63.764 -172.644,34.713 -119.418,131.246 C-95.27,175.043 -27.933,217.214 -9.994,160.678z"></path><path fill="#2563eb" d="M-9.994,160.677 C51.057,211.092 133.831,189.493 94.958,103.345 C94.958,103.345 29.176,-50.213 -20.944,-22.834 C-74.722,6.544 -64.237,96.151 -9.994,160.677z"></path><path fill="#2563eb" d="M100.242,105.752 C100.242,105.757 100.242,105.736 100.242,105.736 C156.154,126.169 161.723,86.208 149.883,66.353 C112.421,3.534 128.201,-32.828 113.863,-83.37 C81.313,-222.739 -15.528,40.717 100.242,105.752z"></path></g>
+            <g transform="matrix(1.4576, 0, 0, 1.4576, 281.292, 263.3)"><path fill="#ffffff" d="M-18.456,-0.001 C-18.456,11.057 -16.138,29.607 -0.615,29.607 C-0.615,29.607 -0.612,29.607 -0.612,29.607 C11.327,29.607 18.456,18.54 18.456,-0.001 C18.456,-9.814 16.48,-17.707 12.741,-22.831 C9.459,-27.328 4.807,-29.607 -0.615,-29.607 C-6.037,-29.607 -10.3,-27.363 -13.28,-22.94 C-16.667,-17.913 -18.456,-9.98 -18.456,-0.001z"></path></g>
+            <g transform="matrix(1.4576, 0, 0, 1.4576, 347.189, 263.3)"><path fill="#ffffff" d="M-18.456,-0.001 C-18.456,11.057 -16.138,29.607 -0.615,29.607 C-0.615,29.607 -0.612,29.607 -0.612,29.607 C11.327,29.607 18.456,18.54 18.456,-0.001 C18.456,-9.814 16.48,-17.707 12.741,-22.831 C9.459,-27.328 4.807,-29.607 -0.615,-29.607 C-6.037,-29.607 -10.3,-27.363 -13.28,-22.94 C-16.667,-17.913 -18.456,-9.98 -18.456,-0.001z"></path></g>
+          </g>
+        </svg>
+        <h1 class="flex font-black pl-4 dark:text-gray-200">Riziq <span class="text-primary">Dev</span></h1>
+      </div>
+      <ul class="hidden md:flex flex-col font-black md:flex-row rtl:space-x-reverse gap-x-12 transition-all duration-300 ease-in-out cursor-pointer">
+        <li class="group flex items-center shrink-0 text-primary">
+          <a href="index.html#home">
+            <i class="bx bxs-dashboard me-2"></i><span>Home</span>
+          </a>
+        </li>
+        <li class="group flex items-center shrink-0">
+          <a href="index.html#about" class="text-gray-900 dark:text-slate-200">About</a>
+        </li>
+        <li class="group flex items-center shrink-0">
+          <a href="index.html#project" class="text-gray-900 dark:text-slate-200">Project</a>
+        </li>
+        <li class="group flex items-center shrink-0">
+          <a href="index.html#contact" class="text-gray-900 dark:text-slate-200">Contact</a>
+        </li>
+      </ul>
+      <div class="flex items-center md:order-2">
+        <button class="mt-1.5 hidden lg:block cursor-pointer"><i class="bx bx-translate text-[23px] md:text-[26px] me-5 md:me-5 dark:text-slate-200"></i></button>
+        <button id="darkBtn" class="flex items-center p-3 me-5 md:me-7 rounded-lg cursor-pointer">
+            <i id="darkIcon" class="bx bx-moon-stars text-xl lg:text-[26px] hover:text-blue-700 text-primary dark:text-yellow-500 transition-transform duration-300 ease-in-out"></i>
+        </button>
+        <div class="text-center flex items-center rounded-lg lg:hidden">
+          <button class="inline-flex items-center justify-center bg-brand box-border border border-transparent hover:bg-brand-strong shadow-xs font-medium leading-5 rounded-base text-sm p-3 focus:outline-none cursor-pointer dark:text-gray-200" type="button" id="menuBtn">
+            <i class="bx bxs-menu text-xl transition-transform duration-300" id="menuIcon"></i>
+          </button>
+        </div>
+        <div class="dropdown dropdown-end hidden lg:block">
+          <button class="group relative inline-flex items-center justify-center gap-2 w-full px-7 py-3 bg-primary text-white font-bold rounded-lg overflow-hidden transition-colors duration-300 hover:bg-blue-700 active:scale-[0.98] select-none cursor-pointer">
+            <span class="relative z-10 tracking-wide text-sm transition-transform duration-300 ease-out">Login</span>
+            <i class="bx bxs-door-open relative z-10 text-lg transition-transform duration-300 ease-out"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+    <div id="drawer" class="fixed top-20 left-0 right-0 bg-white dark:bg-slate-950 shadow-xl lg:hidden translate-y-full transition-all duration-500 h-screen px-6 py-8 ease-[cubic-bezier(.22,1,.36,1)] flex flex-col">
+      <div class="flex-1 text-xl font-semibold text-black space-y-2 overflow-y-auto pb-4">    
+        <a href="#home" id="mega-menu-full-dropdown-button-mobile-1" data-collapse-toggle="mega-menu-full-dropdown" class="drawer-item group flex items-center justify-between w-full text-left py-4 px-6 text-xl font-semibold text-gray-900 hover:text-[#2563eb] hover:bg-[#2563eb]/5 dark:hover:bg-[#2563eb]/15 dark:hover:text-[#2563eb] rounded-2xl opacity-0 -translate-x-10 scale-95 transition-all duration-300 dark:text-gray-200">
+          <span>Beranda</span>
+          <i class='bx bx-chevron-right text-2xl opacity-0 translate-x-0 group-hover:opacity-100 group-hover:translate-x-2 transition-all duration-300'></i>
+        </a>
+        <a href="#about" id="mega-menu-full-dropdown-button-mobile-2" data-collapse-toggle="mega-menu-full-dropdown" class="drawer-item nav-link group flex items-center justify-between w-full text-left py-4 px-6 text-xl font-semibold text-gray-900 hover:text-[#2563eb] hover:bg-[#2563eb]/5 dark:hover:bg-[#2563eb]/15 dark:hover:text-[#2563eb] rounded-2xl opacity-0 -translate-x-10 scale-95 transition-all duration-300 dark:text-gray-200">
+          <span>About</span>
+          <i class='bx bx-chevron-right text-2xl opacity-0 translate-x-0 group-hover:opacity-100 group-hover:translate-x-2 transition-all duration-300'></i>
+        </a>
+        <a href="#project" id="mega-menu-full-dropdown-button-mobile-3" class="drawer-item group flex items-center justify-between w-full text-left py-4 px-6 text-xl font-semibold text-gray-900 hover:text-[#2563eb] hover:bg-[#2563eb]/5 dark:hover:bg-[#2563eb]/15 dark:hover:text-[#2563eb] rounded-2xl opacity-0 -translate-x-10 scale-95 transition-all duration-300 dark:text-gray-200">
+          <span>Project</span>
+          <i class='bx bx-chevron-right text-2xl opacity-0 translate-x-0 group-hover:opacity-100 group-hover:translate-x-2 transition-all duration-300'></i>
+        </a>
+        <a href="#Q&A" id="mega-menu-full-dropdown-button-mobile-4" class="drawer-item group flex items-center justify-between w-full text-left py-4 px-6 text-xl font-semibold text-gray-900 hover:text-[#2563eb] hover:bg-[#2563eb]/5 dark:hover:bg-[#2563eb]/15 dark:hover:text-[#2563eb] rounded-2xl opacity-0 -translate-x-10 scale-95 transition-all duration-300 dark:text-gray-200">
+          <span>Q&A</span>
+          <i class='bx bx-chevron-right text-2xl opacity-0 translate-x-0 group-hover:opacity-100 group-hover:translate-x-2 transition-all duration-300'></i>
+        </a>
+        <a href="#contact" class="drawer-item group flex items-center justify-between w-full text-left py-4 px-6 text-xl font-semibold text-gray-900 hover:text-[#2563eb] hover:bg-[#2563eb]/5 dark:hover:bg-[#2563eb]/15 dark:hover:text-[#2563eb] rounded-2xl opacity-0 -translate-x-10 scale-95 transition-all duration-300 dark:text-gray-200">
+          <span>Contact</span>
+          <i class='bx bx-chevron-right text-2xl opacity-0 translate-x-0 group-hover:opacity-100 group-hover:translate-x-2 transition-all duration-300'></i>
+        </a>
+        <div class="drawer-item flex items-center text-gray-500 justify-between p-5 mt-2 rounded-2xl hover:bg-gray-100 cursor-pointer opacity-0 -translate-x-10 scale-95 transition-all duration-300">
+          <div class="flex items-center gap-2">
+            <i class='bx bx-translate text-2xl me-3'></i>
+            <span class="font-semibold text-base text-gray-700">Bahasa Indonesia</span>
+          </div>
+          <span class="text-sm font-medium">EN</span>
+        </div>
+      </div>
+      <div class="drawer-bottom mt-auto border-t border-gray-200 dark:border-slate-900 pt-6 space-y-6 pb-20">
+        <button class="group relative flex items-center justify-center gap-2 w-full px-7 py-3 bg-blue-600 text-white font-medium rounded-xl overflow-hidden transition-all duration-300 hover:bg-blue-700 active:scale-[0.98] select-none shadow-md hover:shadow-lg">
+          <span class="relative z-10 tracking-wide text-sm transition-transform duration-300 ease-out">
+            Login
+          </span>
+          <i class="bx bxs-door-open relative z-10 text-lg transition-transform duration-300 ease-out group-hover:translate-x-1"></i>
+        </button>
+        <div class="text-sm text-gray-500">
+          <div class="flex flex-wrap justify-center gap-x-4 gap-y-2 text-center">
+            <a href="#" class="hover:text-blue-600 transition-colors">Tentang Kami</a>
+            <span class="hidden sm:inline opacity-50">•</span>
+            <a href="#" class="hover:text-blue-600 transition-colors">Kebijakan Privasi</a>
+            <span class="hidden sm:inline opacity-50">•</span>
+            <a href="#" class="hover:text-blue-600 transition-colors">Syarat & Ketentuan</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>  
+<div id="panel-ai" class="tab-panel">
+    <div class="flex w-full overflow-hidden">
+        <div class="flex flex-col w-full rounded-2xl relative overflow-hidden">
+            <div class="flex flex-col items-end w-full h-screen max-w-4xl mx-auto justify-end p-4 pt-28 md:pb-4 relative overflow-hidden">
+                <div class="relative w-full flex-1 flex flex-col min-h-0">
+                    <div id="chatBox" class="flex-1 w-full overflow-y-auto pr-2 mb-4 space-y-4 scroll-smooth flex flex-col bg-transparent"></div>
+                    <div id="welcomeScramble" class="absolute inset-0 flex items-center justify-center pointer-events-none z-10 transition-opacity duration-500">
+                        <h1 id="scrambleText" class="text-2xl md:text-3xl font-mono font-bold text-primary tracking-wider text-center px-4"></h1>
+                    </div>
+                </div>
+                <div id="imagePreviewContainer" class="hidden my-2 p-2 bg-gray-50 rounded-xl items-center gap-3 w-fit border border-gray-200/50 shadow-xs shrink-0 animate-fade-in">
+                    <img id="imagePreview" src="" class="h-12 w-12 object-cover rounded-lg border bg-white">
+                    <div class="flex flex-col gap-0.5 pr-1">
+                        <span class="text-[11px] font-black text-slate-700">Berkas siap dikirim</span>
+                        <button onclick="clearImage()" class="text-[10px] text-red-500 hover:text-red-600 font-black transition-colors cursor-pointer text-left">Hapus</button>
+                    </div>
+                </div>
+                <div id="equalizer-container" class="hidden absolute inset-0 bottom-32 flex flex-col items-center justify-center gap-6 select-none bg-white/95 backdrop-blur-md z-10 pointer-events-none">       
+                    <div class="relative flex items-center justify-center h-56 w-56 animate-fade-in">                    
+                        <div class="absolute inset-10 rounded-full border border-[#2563eb]/30 animate-ping duration-1000"></div>                    
+                        <div class="absolute inset-2 rounded-full border border-dashed border-gray-200 animate-[spin_60s_linear_infinite]"></div>                    
+                        <div class="absolute inset-6 rounded-full border-2 border-[#2563eb] border-r-transparent border-l-transparent opacity-40 animate-[spin_6s_linear_infinite_reverse]"></div>                    
+                        <div class="absolute inset-12 rounded-full border border-gray-100 flex items-center justify-center">
+                            <div class="absolute h-full w-[1px] bg-gray-200/50"></div>
+                            <div class="absolute w-full h-[1px] bg-gray-200/50"></div>
+                        </div>                    
+                        <div id="ai-orb" class="absolute w-24 h-24 rounded-full bg-[#2563eb] flex items-center justify-center border-[6px] border-white shadow-sm hover:scale-105 active:scale-95 transition-all duration-300 cursor-pointer overflow-hidden z-10">                        
+                            <div class="absolute inset-0 bg-gradient-to-tr from-transparent via-white/10 to-transparent pointer-events-none"></div>                        
+                            <i class="bx bxs-bot text-white text-3xl opacity-100"></i>
+                        </div>
+                    </div>
+                    <div class="flex flex-col items-center gap-1">
+                        <span id="hacker-text" class="text-xs text-[#2563eb] font-mono font-black tracking-widest min-h-[20px]">
+                            SELAMAT DATANG RIZIQ
+                        </span>
+                        <span class="text-[10px] text-gray-400 font-bold tracking-wide">Klik tombol merah di bawah untuk selesai</span>
+                    </div>
+                </div>
+                <div id="input-container" class="sticky bottom-10 w-full max-w-4xl mx-auto bg-white border border-gray-200/90 dark:bg-neutral-950 dark:border-slate-800 rounded-xl p-3 sm:p-4.5 flex flex-col gap-3 sm:gap-4 focus-within:border-[#2563eb] focus-within:shadow-[0_0_0_2px_#2563eb] transition-all duration-200 shadow-xs shrink-0 z-20">
+                    <div class="flex items-start gap-3 sm:gap-4 w-full relative">
+                        <div class="flex-1 min-w-0 pt-1.5">
+                            <textarea 
+                                id="question"
+                                rows="1"
+                                placeholder="Ask a question or describe a task..."
+                                class="w-full bg-transparent border-0 m-0 p-0 resize-none focus:outline-none text-sm sm:text-base font-extrabold text-slate-800 placeholder-gray-400 min-h-[44px] sm:min-h-[48px] max-h-[120px] scroll-smooth leading-relaxed"
+                                onkeypress="if(event.key === 'Enter' && !event.shiftKey) { event.preventDefault(); sendChat(); }"
+                            ></textarea>
+                        </div>                    
+                        <div class="flex items-center gap-2 shrink-0">
+                            <button 
+                                id="btnToggleVoice"
+                                onclick="toggleVoiceChat()"
+                                class="h-9 w-9 sm:h-10 sm:w-10 bg-gray-100 hover:bg-gray-200 text-slate-600 rounded-xl transition-all flex items-center justify-center active:scale-95 cursor-pointer shadow-sm relative group"
+                                aria-label="Start voice chat"
+                                title="Bicara dengan Mimin">
+                                <i id="voiceIcon" class="bx bx-microphone text-xl sm:text-2xl font-black"></i>
+                                <span id="voicePulseRing" class="absolute inset-0 rounded-xl bg-red-500/20 animate-ping hidden"></span>
+                            </button>
+                            <button 
+                                onclick="sendChat()"
+                                class="h-9 w-9 sm:h-10 sm:w-10 bg-[#2563eb] hover:bg-blue-700 text-white rounded-xl transition-all flex items-center justify-center active:scale-95 cursor-pointer shadow-sm"
+                                aria-label="Send message">
+                                <i class="bx bx-arrow-up text-xl sm:text-2xl font-black"></i>
+                            </button>
+                        </div>
+                    </div>        
+                    <div class="flex flex-col gap-3 pt-3 border-t border-gray-100/80 sm:flex-row sm:items-center sm:justify-between select-none">
+                        <div class="flex flex-wrap items-center gap-2">
+                            <label class="cursor-pointer bg-white border border-gray-200 hover:bg-gray-50 h-8 sm:h-9 px-2.5 sm:px-3.5 rounded-lg transition-all flex items-center justify-center gap-1.5 active:scale-95 shadow-2xs text-slate-600 text-[11px] sm:text-xs font-black" title="Attach file">
+                                <i class="bx bx-paperclip text-sm sm:text-base"></i>
+                                <span class="tracking-wide">Attach file</span>
+                                <input type="file" id="imageInput" accept="image/*" class="hidden" onchange="previewFile()">
+                            </label>
+            
+                            <button type="button" class="bg-white border border-gray-200 hover:bg-gray-50 h-8 sm:h-9 px-2.5 sm:px-3.5 rounded-lg transition-all flex items-center justify-center gap-1.5 active:scale-95 shadow-2xs text-slate-600 cursor-pointer text-[11px] sm:text-xs font-black">
+                                <i class="bx bx-git-branch text-sm sm:text-base"></i>
+                                <span class="tracking-wide">Select repo</span>
+                            </button>
+                        </div>
+                        <div class="flex items-center justify-between gap-4 sm:justify-end">
+                            <button type="button" class="flex items-center gap-1 bg-white hover:bg-gray-50 border border-gray-200 px-2 sm:px-2.5 py-1 sm:py-1.5 rounded-md text-slate-600 transition text-[11px] sm:text-xs font-black cursor-pointer shadow-2xs">
+                                <span>Auto</span>
+                                <i class="bx bx-chevron-down text-xs sm:text-sm"></i>
+                            </button>        
+                            <div class="flex items-center gap-2">
+                                <i class="bx bx-coffee text-base sm:text-lg text-[#2563eb]"></i>
+                                <span class="text-[11px] sm:text-xs font-black text-slate-700">Autonomous</span>
+                                <label class="relative inline-flex items-center cursor-pointer origin-right scale-90 sm:scale-100">
+                                    <input type="checkbox" id="toggleAutonomous" class="sr-only peer" checked>
+                                    <div class="w-9 h-5 sm:w-11 sm:h-6 bg-gray-200 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] sm:after:top-[4px] after:start-[2px] sm:after:start-[4px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-3.5 sm:after:h-4 after:w-3.5 sm:after:w-4 after:transition-all peer-checked:bg-[#2563eb]"></div>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<script src="script.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    const scrambleElement = document.getElementById("scrambleText");
+    const welcomeOverlay = document.getElementById("welcomeScramble");
+    
+    // 1. Array kalimat yang akan di-looping
+    const texts = [
+        "Ada yang bisa Mimin bantu hari ini?",
+        "Selamat datang riziq"
+    ];
+    
+    const chars = "!<>-_\\/[]{}—=+*^?#________";
+    let textIndex = 0;
+    let frame = 0;
+    const totalFrames = 30; // Durasi animasi per kata (sekitar 1.2 detik)
+    let scrambleInterval = null;
+
+    function scramble() {
+        let currentTargetText = texts[textIndex];
+        let output = "";
+        const progress = frame / totalFrames;
+
+        for (let i = 0; i < currentTargetText.length; i++) {
+            if (currentTargetText[i] === " ") {
+                output += " ";
+                continue;
+            }
+
+            // Jika progres karakter sudah selesai, tampilkan huruf asli
+            if (i / currentTargetText.length < progress) {
+                output += currentTargetText[i];
+            } else {
+                // Tampilkan karakter acak
+                output += chars[Math.floor(Math.random() * chars.length)];
+            }
+        }
+
+        if (scrambleElement) {
+            scrambleElement.innerText = output;
+        }
+
+        if (frame < totalFrames) {
+            frame++;
+            setTimeout(scramble, 40); // Kecepatan efek acak per karakter (ms)
+        }
+    }
+
+    // 2. Fungsi untuk mulai animasi & ganti teks berikutnya
+    function startNextScramble() {
+        frame = 0; // Reset frame animasi
+        scramble(); // Jalankan efek scramble
+        
+        // Pindah ke teks berikutnya untuk loop selanjutnya
+        textIndex = (textIndex + 1) % texts.length; 
+    }
+
+    // Jalankan pertama kali
+    startNextScramble();
+
+    // 3. Set interval looping setiap 5 detik (5000 ms)
+    scrambleInterval = setInterval(startNextScramble, 5000);
+
+    // 4. Sembunyikan & stop looping ketika pengguna mulai kirim/terima pesan
+    const chatBox = document.getElementById("chatBox");
+    if (chatBox) {
+        const observer = new MutationObserver(() => {
+            if (chatBox.children.length > 0) {
+                // Hentikan interval agar tidak boros memori/CPU
+                if (scrambleInterval) clearInterval(scrambleInterval);
+
+                if (welcomeOverlay) {
+                    welcomeOverlay.classList.add("opacity-0");
+                    setTimeout(() => welcomeOverlay.remove(), 500); // Hapus dari DOM setelah fade out
+                }
+                observer.disconnect();
+            }
+        });
+
+        observer.observe(chatBox, { childList: true });
+    }
+});
+    // --- LOGIKA ANIMASI TEKS HACKER / SCRAMBLE ---
+const targetText = "SELAMAT DATANG RIZIQ";
+const chars = "!@#$%^&*()_+-=[]{}|;:,.<>?/0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+
+function runHackerEffect() {
+  const textElement = document.getElementById("hacker-text");
+  if (!textElement) return;
+
+  let iterations = 0;
+  const maxIterations = targetText.length;
+
+  const interval = setInterval(() => {
+    textElement.innerText = targetText
+      .split("")
+      .map((letter, index) => {
+        // Jika karakter adalah spasi, biarkan tetap spasi
+        if (letter === " ") return " ";
+        
+        // Karakter yang sudah "terpecahkan" akan menampilkan huruf aslinya
+        if (index < iterations) {
+          return targetText[index];
+        }
+        
+        // Karakter sisanya diacak dengan simbol/angka/huruf
+        return chars[Math.floor(Math.random() * chars.length)];
+      })
+      .join("");
+
+    if (iterations >= maxIterations) {
+      clearInterval(interval);
+    }
+
+    iterations += 1 / 3; // Mengatur kecepatan terbukanya karakter asli
+  }, 30);
+}
+
+// Jalankan animasi pertama kali saat halaman dimuat
+document.addEventListener("DOMContentLoaded", () => {
+  runHackerEffect();
+  
+  // Looping ulang animasinya setiap 5 detik (5000 md)
+  setInterval(runHackerEffect, 5000);
+});
+
+  // --- LOGIKA ANIMASI SMOOTH SIDEBAR (GSAP) ---
+  document.addEventListener("DOMContentLoaded", () => {
+    const sidebar = document.getElementById("sidebar-left");
+    const btnHide = document.getElementById("toggle-sidebar-hide");
+    const btnShow = document.getElementById("toggle-sidebar-show");
+
+    if(btnShow) gsap.set(btnShow, { display: "none", opacity: 0, x: -10 });
+
+    if(btnHide) {
+      btnHide.addEventListener("click", () => {
+        let tl = gsap.timeline();
+        tl.to(sidebar, { 
+          x: "-100%", opacity: 0, width: 0, paddingLeft: 0, paddingRight: 0, duration: 0.5, ease: "power3.inOut",
+          onComplete: () => { if(sidebar) sidebar.style.setProperty('display', 'none', 'important'); }
+        });
+        tl.to(btnShow, { display: "flex", opacity: 1, x: 0, duration: 0.3, ease: "power2.out" }, "-=0.2");
+      });
+    }
+
+    if(btnShow) {
+      btnShow.addEventListener("click", () => {
+        let tl = gsap.timeline();
+        tl.to(btnShow, { opacity: 0, x: -10, duration: 0.2, ease: "power2.in", onComplete: () => { btnShow.style.display = "none"; } });
+        tl.to(sidebar, { display: "flex", x: "0%", width: "5rem", paddingLeft: "1.25rem", paddingRight: "1.25rem", opacity: 1, duration: 0.5, ease: "power3.inOut" }, "-=0.1");
+      });
+    }
+  });
+
+  function previewFile() {
+    const file = document.getElementById('imageInput').files[0];
+    const previewContainer = document.getElementById('imagePreviewContainer');
+    const previewImg = document.getElementById('imagePreview');
+
+    if (file) {
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        previewImg.src = e.target.result;
+        previewContainer.classList.remove('hidden');
+        previewContainer.classList.add('flex');
+      }
+      reader.readAsDataURL(file);
+    }
+  }
+
+  function clearImage() {
+    const imgInput = document.getElementById('imageInput');
+    if(imgInput) imgInput.value = "";
+    
+    const previewContainer = document.getElementById('imagePreviewContainer');
+    if(previewContainer) {
+        previewContainer.classList.remove('flex');
+        previewContainer.classList.add('hidden');
+    }
+    const previewImg = document.getElementById('imagePreview');
+    if(previewImg) previewImg.src = "";
+  }
+
+  // --- KOLEKSI STATE GLOBAL UNTUK REAL-TIME VOICE (SPEECH RECOGNITION) ---
+  let isVoiceActive = false;
+  let recognition = null;
+  window.aiIsTalking = false;
+
+  // Fungsi Saklar Pengendali Tombol Voice UI
+  async function toggleVoiceChat() {
+    const btn = document.getElementById("btnToggleVoice");
+    const icon = document.getElementById("voiceIcon");
+    const pulseRing = document.getElementById("voicePulseRing");
+    
+    const chatBox = document.getElementById("chatBox");
+    const inputContainer = document.getElementById("input-container");
+    const equalizerContainer = document.getElementById("equalizer-container");
+    const previewContainer = document.getElementById("imagePreviewContainer");
+
+    if (!isVoiceActive) {
+      console.log("[DEBUG] Mengaktifkan Mode Suara Terus Menerus...");
+      isVoiceActive = true;
+      if(btn) {
+        btn.classList.remove("bg-gray-100", "hover:bg-gray-200", "text-slate-600");
+        btn.classList.add("bg-red-500", "hover:bg-red-600", "text-white");
+      }
+      if(icon) { icon.classList.remove("bx-microphone"); icon.classList.add("bx-stop-circle", "animate-pulse"); }
+      if(pulseRing) pulseRing.classList.remove("hidden");
+      
+      // GSAP: Sembunyikan ruang chat
+      let tlHide = gsap.timeline();
+      tlHide.to([chatBox, inputContainer, previewContainer].filter(Boolean), {
+        y: 80,
+        opacity: 0,
+        duration: 0.4,
+        ease: "power3.in",
+        stagger: 0.05,
+        onComplete: () => {
+          if(chatBox) chatBox.classList.add("hidden");
+          if(inputContainer) inputContainer.classList.add("hidden");
+          if(previewContainer) previewContainer.classList.add("hidden");
+          
+          if(equalizerContainer) {
+            equalizerContainer.classList.remove("hidden");
+            gsap.fromTo(equalizerContainer, 
+              { opacity: 0, scale: 0.95 }, 
+              { opacity: 1, scale: 1, duration: 0.4, ease: "power3.out" }
+            );
+          }
+        }
+      });
+
+      startVoiceChat();
+    } else {
+      console.log("[DEBUG] Mematikan Mode Suara...");
+      isVoiceActive = false;
+      if(btn) {
+        btn.classList.remove("bg-red-500", "hover:bg-red-600", "text-white");
+        btn.classList.add("bg-gray-100", "hover:bg-gray-200", "text-slate-600");
+      }
+      if(icon) { icon.classList.remove("bx-stop-circle", "animate-pulse"); icon.classList.add("bx-microphone"); }
+      if(pulseRing) pulseRing.classList.add("hidden");
+
+      // Stop Audio jika Mimin lagi ngomong saat kita matikan mic
+      if (window.currentMiminAudio) {
+        window.currentMiminAudio.pause();
+      }
+
+      if(equalizerContainer) {
+        gsap.to(equalizerContainer, {
+          opacity: 0,
+          scale: 0.95,
+          duration: 0.3,
+          ease: "power3.in",
+          onComplete: () => {
+            equalizerContainer.classList.add("hidden");
+            
+            if(chatBox) chatBox.classList.remove("hidden");
+            if(inputContainer) inputContainer.classList.remove("hidden");
+            
+            gsap.fromTo([chatBox, inputContainer].filter(Boolean), 
+              { y: 40, opacity: 0 },
+              { y: 0, opacity: 1, duration: 0.5, ease: "power3.out", stagger: 0.05 }
+            );
+          }
+        });
+      }
+
+      stopVoiceChat();
+    }
+  }
+
+  // Speech Recognition (Web Speech API)
+  function startVoiceChat() {
+    const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+    if (!SpeechRecognition) {
+      alert("Waduh Kak, browser kamu belum mendukung fitur suara ini. Coba gunakan Google Chrome!");
+      toggleVoiceChat();
+      return;
+    }
+
+    if (!recognition) {
+      recognition = new SpeechRecognition();
+      recognition.lang = 'id-ID'; 
+      recognition.continuous = true; 
+      recognition.interimResults = false;
+
+      recognition.onstart = () => {
+        console.log("[DEBUG] Mikrofon aktif, silakan bicara...");
+      };
+
+      recognition.onresult = (event) => {
+        const currentResultIndex = event.resultIndex;
+        const textResult = event.results[currentResultIndex][0].transcript.trim();
+        console.log("[DEBUG] Suara terdeteksi:", textResult);
+        
+        if (textResult !== "") {
+          const inputQuestion = document.getElementById("question");
+          if (inputQuestion) inputQuestion.value = textResult;
+          
+          // OPER LANGSUNG TEKS HASIL REKAMAN KE FUNCTION SENDCHAT
+          sendChat(textResult); 
+        }
+      };
+
+      recognition.onerror = (err) => {
+        console.error("[ERROR] Gagal membaca suara:", err.error);
+        if (isVoiceActive && err.error === 'no-speech' && !window.aiIsTalking) {
+          try { recognition.start(); } catch(e){}
+        }
+      };
+
+      recognition.onend = () => {
+        console.log("[DEBUG] Recognition stopped.");
+        if (isVoiceActive && !window.aiIsTalking) {
+          try { recognition.start(); } catch(e){}
+        }
+      };
+    }
+
+    try {
+      recognition.start();
+    } catch(e) {
+      console.log("[DEBUG] Recognition sudah aktif.");
+    }
+  }
+
+  function stopVoiceChat() {
+    isVoiceActive = false;
+    window.aiIsTalking = false;
+    if (recognition) {
+      try { recognition.stop(); } catch(e){}
+    }
+    console.log("[DEBUG] Fungsi mic dibersihkan.");
+  }
+
+  // --- LOGIKA KIRIM CHAT (TEXT / VOICE) ---
+  async function sendChat(overrideText = null) {
+    let input = document.getElementById("question");
+    let imageInput = document.getElementById("imageInput");
+    let chatBox = document.getElementById("chatBox");
+    let toggleAutonomous = document.getElementById("toggleAutonomous");
+
+    // Gunakan overrideText dari voice jika ada, atau ambil dari input biasa
+    let question = overrideText ? overrideText.trim() : (input ? input.value.trim() : "");
+    let hasImage = imageInput && imageInput.files.length > 0;
+    let isAutonomous = toggleAutonomous ? toggleAutonomous.checked : false;
+
+    if(!question && !hasImage) return;
+
+    const timeNow = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+
+    let userMessageHtml = `
+        <div class="flex items-start gap-3 max-w-[85%] self-end flex-row-reverse animate-fade-in">
+          <div class="w-8 h-8 rounded-lg bg-gray-100 text-slate-700 flex items-center justify-center shrink-0 text-sm font-black border border-gray-200/40">U</div>
+          <div class="bg-[#2563eb] text-white p-3.5 rounded-2xl rounded-tl-none shadow-xs">
+    `;
+    
+    if(hasImage && document.getElementById('imagePreview')) { 
+      userMessageHtml += `<img src="${document.getElementById('imagePreview').src}" class="max-h-48 rounded-xl mb-2 border border-white/20 shadow-xs">`; 
+    }
+    if(question) { 
+      userMessageHtml += `<p class="text-sm font-extrabold leading-relaxed">${question}</p>`; 
+    }
+    
+    userMessageHtml += `
+            <span class="text-[10px] font-black text-blue-200 block mt-1.5 text-right">${timeNow}</span>
+          </div>
+        </div>
+    `;
+    
+    if(chatBox) {
+      chatBox.innerHTML += userMessageHtml;
+      chatBox.scrollTop = chatBox.scrollHeight;
+    }
+
+    if(input) input.value = "";
+    let savedFile = imageInput && imageInput.files.length > 0 ? imageInput.files[0] : null;
+    clearImage();
+
+    // Loader Status
+    if(chatBox) {
+      chatBox.innerHTML += `
+          <div id="loading" class="flex items-start gap-3 max-w-[85%] animate-fade-in">
+            <div class="w-8 h-8 rounded-lg bg-blue-100 text-[#2563eb] flex items-center justify-center shrink-0 border border-blue-200/20 text-sm">
+              <i class="bx bxs-robot text-base animate-bounce"></i>
+            </div>
+            <div class="bg-gray-50 border border-gray-100 p-3.5 rounded-2xl rounded-tl-none shadow-[0_1px_2px_rgba(0,0,0,0.01)] text-slate-500 font-extrabold text-sm flex flex-col gap-1">
+              <span>Mimin sedang mengamati & berpikir...</span>
+              <span id="realtimeTimer" class="text-[11px] text-gray-400 font-medium tracking-wide">Waktu tunggu: 0.00 detik</span>
+            </div>
+          </div>
+      `;
+      chatBox.scrollTop = chatBox.scrollHeight;
+    }
+
+    const startTime = performance.now(); 
+    let timerInterval = setInterval(() => {
+      const elapsed = ((performance.now() - startTime) / 1000).toFixed(2);
+      const timerElement = document.getElementById("realtimeTimer");
+      if (timerElement) { timerElement.innerText = `Waktu tunggu: ${elapsed} detik`; }
+    }, 50);
+
+    try {
+      let formData = new FormData();
+      formData.append('question', question);
+      if(savedFile) { formData.append('image', savedFile); }
+      formData.append('autonomous', isAutonomous ? '1' : '0');
+
+      let response = await fetch("/ai/chat", {
+        method: "POST",
+        headers: { "X-CSRF-TOKEN": document.querySelector('meta[name="csrf-token"]').content },
+        body: formData
+      });
+
+      let data = await response.json();
+      clearInterval(timerInterval);
+
+      const endTime = performance.now(); 
+      const responseTime = ((endTime - startTime) / 1000).toFixed(2);
+
+      if(document.getElementById("loading")) document.getElementById("loading").remove();
+
+      if(chatBox) {
+        chatBox.innerHTML += `
+            <div class="flex items-start gap-3 max-w-[85%] animate-fade-in">
+              <div class="w-8 h-8 rounded-lg bg-blue-100 text-[#2563eb] flex items-center justify-center shrink-0 border border-blue-200/20 text-sm">
+                <i class="bx bxs-robot text-base"></i>
+              </div>
+              <div class="bg-gray-50 border border-gray-100 p-3.5 rounded-2xl rounded-tl-none shadow-[0_1px_2px_rgba(0,0,0,0.01)]">
+                <div class="text-sm font-extrabold text-slate-800 leading-relaxed whitespace-pre-line">${data.reply}</div>
+                <div class="flex justify-between items-center gap-4 mt-1.5 select-none">
+                    <span class="text-[10px] font-black text-gray-400/80 block text-left">Respon: ${responseTime} detik</span>
+                    <span class="text-[10px] font-black text-gray-400 block text-right">${timeNow}</span>
+                </div>
+              </div>
+            </div>
+        `;
+        chatBox.scrollTop = chatBox.scrollHeight;
+      }
+
+      // ====================================================================
+      // LOGIKA PEMUTARAN AUDIO (ELEVENLABS)
+      // ====================================================================
+      if (data.audio_url) {
+        console.log("[DEBUG] Audio URL diterima:", data.audio_url);
+        
+        // Hentikan penangkap suara sementara saat Mimin ngomong
+        if (recognition) {
+          window.aiIsTalking = true; 
+          try { recognition.stop(); } catch(e){}
+        }
+
+        if (window.currentMiminAudio) {
+          window.currentMiminAudio.pause();
+        }
+
+        window.currentMiminAudio = new Audio(data.audio_url);
+        window.currentMiminAudio.volume = 1.0; 
+        
+        const orb = document.getElementById("ai-orb");
+
+        window.currentMiminAudio.addEventListener("play", () => {
+          console.log("[DEBUG] Mimin sedang berbicara...");
+          if (orb) orb.classList.add("animate-orb-talking");
+        });
+
+        // Ketika audio selesai diputar
+        window.currentMiminAudio.addEventListener("ended", () => {
+          console.log("[DEBUG] Mimin selesai ngomong.");
+          if (orb) orb.classList.remove("animate-orb-talking");
+          window.aiIsTalking = false;
+
+          // Aktifkan kembali penangkap mic jika mode suara masih aktif
+          if (isVoiceActive && recognition) {
+            console.log("[DEBUG] Mengaktifkan kembali mic...");
+            try { recognition.start(); } catch(e){}
+          }
+        });
+
+        // Jalankan audio
+        let playPromise = window.currentMiminAudio.play();
+        if (playPromise !== undefined) {
+          playPromise.catch(err => {
+            console.error("[ERROR] Autoplay terblokir browser:", err);
+            if(orb) orb.classList.remove("animate-orb-talking");
+            window.aiIsTalking = false;
+            if (isVoiceActive && recognition) { try { recognition.start(); } catch(e){} }
+          });
+        }
+      } else if (data.error) {
+        console.warn("[WARNING] Response tidak memuat audio_url:", data.error);
+      }
+
+    } catch (error) {
+      clearInterval(timerInterval);
+      if(document.getElementById("loading")) document.getElementById("loading").remove();
+      console.error("[ERROR] Gagal mengirim pesan:", error);
+    }
+  }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,1049 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Riziq | 2026</title>
+    
+    <link rel="stylesheet" href="output.css">
+    <link rel="stylesheet" href="/assets/css/style.css">
+    <link rel="stylesheet" href="/boxicons-master/css/boxicons.min.css">
+    <link rel="icon" type="image/png" href="/assets/svg/cursor.svg">
+    <link href="https://cdn.boxicons.com/3.0.7/fonts/basic/boxicons.min.css" rel="stylesheet"/>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+    <link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+      }
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+  <body class="dark:bg-neutral-950">
+
+    <section id="home" class="relative w-full min-h-screen bg-white dark:bg-neutral-950 overflow-hidden">
+      <div id="splash-screen" class="fixed inset-0 bg-white flex items-center justify-center z-[99999] transition-all duration-[800ms] ease-in-out">
+        <h1 id="greeting-text" class="text-5xl md:text-6xl font-extrabold flex items-center gap-4 opacity-0 translate-y-4 transition-all duration-300 ease-in-out">
+          Hello <span class="emoji">👋</span>
+        </h1>
+      </div>
+      <div id="progressBar" class="fixed top-0 left-0 right-0 h-1.5 bg-blue-600 origin-left z-[99999]"></div>
+        <div id="hero-grid-cells" class="absolute inset-0 w-full h-full flex flex-wrap z-0"></div>
+        <div class="absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-white dark:from-slate-950 to-transparent z-[5] pointer-events-none"></div>
+        <div class="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-white dark:from-slate-950 to-transparent z-[5] pointer-events-none"></div>
+        <nav id="MainNavbar" class="bg-white/80 dark:bg-neutral-950/80 backdrop-blur-sm w-full fixed top-0 z-[9999] pointer-events-auto">
+          <div class="w-full lg:max-w-screen-xl mx-auto p-4 pt-8 flex justify-between">
+            <div id="IconSideBar" class="group flex justify-start items-center h-9 my-2 cursor-pointer transition-all ease-in-out">
+              <svg class="group-hover:hidden" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 600" width="500" height="600" style="width: 100%; height: 100%;">
+                <defs><clipPath id="element_clip_hero"><rect width="500" height="600" x="0" y="0"></rect></clipPath></defs>
+                <g clip-path="url(#element_clip_hero)">
+                  <g transform="matrix(-1.4576, 0, 0, 1.4576, 265.367, 317.039)"><path fill="#2563eb" d="M124.872,-2.098 C121.933,-31.071 121.463,-58.981 113.863,-83.37 C81.313,-222.739 -107.797,-222.6 -145.633,-84.076 C-201.448,150.349 133.689,84.831 124.872,-2.098z"></path><path fill="#2563eb" d="M-9.994,160.678 C7.798,54.302 -74.528,-129.561 -145.633,-84.076 C-151.149,-63.764 -172.644,34.713 -119.418,131.246 C-95.27,175.043 -27.933,217.214 -9.994,160.678z"></path><path fill="#2563eb" d="M-9.994,160.677 C51.057,211.092 133.831,189.493 94.958,103.345 C94.958,103.345 29.176,-50.213 -20.944,-22.834 C-74.722,6.544 -64.237,96.151 -9.994,160.677z"></path><path fill="#2563eb" d="M100.242,105.752 C100.242,105.757 100.242,105.736 100.242,105.736 C156.154,126.169 161.723,86.208 149.883,66.353 C112.421,3.534 128.201,-32.828 113.863,-83.37 C81.313,-222.739 -15.528,40.717 100.242,105.752z"></path></g>
+                  <g transform="matrix(1.4576, 0, 0, 1.4576, 281.292, 263.3)"><path fill="#ffffff" d="M-18.456,-0.001 C-18.456,11.057 -16.138,29.607 -0.615,29.607 C-0.615,29.607 -0.612,29.607 -0.612,29.607 C11.327,29.607 18.456,18.54 18.456,-0.001 C18.456,-9.814 16.48,-17.707 12.741,-22.831 C9.459,-27.328 4.807,-29.607 -0.615,-29.607 C-6.037,-29.607 -10.3,-27.363 -13.28,-22.94 C-16.667,-17.913 -18.456,-9.98 -18.456,-0.001z"></path></g>
+                  <g transform="matrix(1.4576, 0, 0, 1.4576, 347.189, 263.3)"><path fill="#ffffff" d="M-18.456,-0.001 C-18.456,11.057 -16.138,29.607 -0.615,29.607 C-0.615,29.607 -0.612,29.607 -0.612,29.607 C11.327,29.607 18.456,18.54 18.456,-0.001 C18.456,-9.814 16.48,-17.707 12.741,-22.831 C9.459,-27.328 4.807,-29.607 -0.615,-29.607 C-6.037,-29.607 -10.3,-27.363 -13.28,-22.94 C-16.667,-17.913 -18.456,-9.98 -18.456,-0.001z"></path></g>
+                </g>
+              </svg>
+              <h1 class="flex font-black pl-4 dark:text-gray-200">Riziq <span class="text-primary">Dev</span></h1>
+            </div>
+            <ul class="hidden md:flex flex-col font-black md:flex-row rtl:space-x-reverse gap-x-12 transition-all duration-300 ease-in-out cursor-pointer">
+              <li class="group flex items-center shrink-0 text-primary">
+                <a href="#home">
+                  <i class="bx bxs-dashboard me-2"></i><span>Beranda</span>
+                </a>
+              </li>
+              <li class="group flex items-center shrink-0">
+                <a href="#about" class="text-gray-900 dark:text-slate-200">Tentang</a>
+              </li>
+              <li class="group flex items-center shrink-0">
+                <a href="#project" class="text-gray-900 dark:text-slate-200">Projek</a>
+              </li>
+              <li class="group flex items-center shrink-0">
+                <a href="#contact" class="text-gray-900 dark:text-slate-200">Kontak</a>
+              </li>
+            </ul>
+            <div class="flex items-center md:order-2">
+              <button class="mt-1.5 hidden lg:block cursor-pointer"><i class="bx bx-translate text-[23px] md:text-[26px] me-5 md:me-5 dark:text-slate-200"></i></button>
+              <button id="darkBtn" class="flex items-center p-3 me-5 md:me-7 rounded-lg cursor-pointer">
+                  <i id="darkIcon" class="bx bx-moon-stars text-xl lg:text-[26px] hover:text-blue-700 text-primary dark:text-yellow-500 transition-transform duration-300 ease-in-out"></i>
+              </button>
+              <div class="text-center flex items-center rounded-lg lg:hidden">
+                <button class="inline-flex items-center justify-center bg-brand box-border border border-transparent hover:bg-brand-strong shadow-xs font-medium leading-5 rounded-base text-sm p-3 focus:outline-none cursor-pointer dark:text-gray-200" type="button" id="menuBtn">
+                  <i class="bx bxs-menu text-xl transition-transform duration-300" id="menuIcon"></i>
+                </button>
+              </div>
+              <div class="dropdown dropdown-end hidden lg:block">
+                <button class="group relative inline-flex items-center justify-center gap-2 w-full px-7 py-3 bg-primary text-white font-bold rounded-lg overflow-hidden transition-colors duration-300 hover:bg-blue-700 active:scale-[0.98] select-none cursor-pointer">
+                  <span class="relative z-10 tracking-wide text-sm transition-transform duration-300 ease-out">Login</span>
+                  <i class="bx bxs-door-open relative z-10 text-lg transition-transform duration-300 ease-out"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div id="drawer" class="fixed top-20 left-0 right-0 bg-white dark:bg-neutral-950 shadow-xl lg:hidden translate-y-full transition-all duration-500 h-screen px-6 py-8 ease-[cubic-bezier(.22,1,.36,1)] flex flex-col">
+            <div class="flex-1 text-xl font-semibold text-black space-y-2 overflow-y-auto pb-4">    
+              <a hrefBeranda" id="mega-menu-full-dropdown-button-mobile-1" data-collapse-toggle="mega-menu-full-dropdown" class="drawer-item group flex items-center justify-between w-full text-left py-4 px-6 text-xl font-semibold text-gray-900 hover:text-[#2563eb] hover:bg-[#2563eb]/5 dark:hover:bg-[#2563eb]/15 dark:hover:text-[#2563eb] rounded-2xl opacity-0 -translate-x-10 scale-95 transition-all duration-300 dark:text-gray-200">
+                <span>Beranda</span>
+                <i class='bx bx-chevron-right text-2xl opacity-0 translate-x-0 group-hover:opacity-100 group-hover:translate-x-2 transition-all duration-300'></i>
+              </a>
+              <a href="#about" id="mega-menu-full-dropdown-button-mobile-2" data-collapse-toggle="mega-menu-full-dropdown" class="drawer-item nav-link group flex items-center justify-between w-full text-left py-4 px-6 text-xl font-semibold text-gray-900 hover:text-[#2563eb] hover:bg-[#2563eb]/5 dark:hover:bg-[#2563eb]/15 dark:hover:text-[#2563eb] rounded-2xl opacity-0 -translate-x-10 scale-95 transition-all duration-300 dark:text-gray-200">
+                <span>Tentang</span>
+                <i class='bx bx-chevron-right text-2xl opacity-0 translate-x-0 group-hover:opacity-100 group-hover:translate-x-2 transition-all duration-300'></i>
+              </a>
+              <a href="#project" id="mega-menu-full-dropdown-button-mobile-3" class="drawer-item group flex items-center justify-between w-full text-left py-4 px-6 text-xl font-semibold text-gray-900 hover:text-[#2563eb] hover:bg-[#2563eb]/5 dark:hover:bg-[#2563eb]/15 dark:hover:text-[#2563eb] rounded-2xl opacity-0 -translate-x-10 scale-95 transition-all duration-300 dark:text-gray-200">
+                <span>Projek</span>
+                <i class='bx bx-chevron-right text-2xl opacity-0 translate-x-0 group-hover:opacity-100 group-hover:translate-x-2 transition-all duration-300'></i>
+              </a>
+              <a href="#Q&A" id="mega-menu-full-dropdown-button-mobile-4" class="drawer-item group flex items-center justify-between w-full text-left py-4 px-6 text-xl font-semibold text-gray-900 hover:text-[#2563eb] hover:bg-[#2563eb]/5 dark:hover:bg-[#2563eb]/15 dark:hover:text-[#2563eb] rounded-2xl opacity-0 -translate-x-10 scale-95 transition-all duration-300 dark:text-gray-200">
+                <span>Q&A</span>
+                <i class='bx bx-chevron-right text-2xl opacity-0 translate-x-0 group-hover:opacity-100 group-hover:translate-x-2 transition-all duration-300'></i>
+              </a>
+              <a href="#contact" class="drawer-item group flex items-center justify-between w-full text-left py-4 px-6 text-xl font-semibold text-gray-900 hover:text-[#2563eb] hover:bg-[#2563eb]/5 dark:hover:bg-[#2563eb]/15 dark:hover:text-[#2563eb] rounded-2xl opacity-0 -translate-x-10 scale-95 transition-all duration-300 dark:text-gray-200">
+                <span>Kontak</span>
+                <i class='bx bx-chevron-right text-2xl opacity-0 translate-x-0 group-hover:opacity-100 group-hover:translate-x-2 transition-all duration-300'></i>
+              </a>
+              <div class="drawer-item flex items-center text-gray-500 justify-between p-5 mt-2 rounded-2xl hover:bg-gray-100 cursor-pointer opacity-0 -translate-x-10 scale-95 transition-all duration-300">
+                <div class="flex items-center gap-2">
+                  <i class='bx bx-translate text-2xl me-3'></i>
+                  <span class="font-semibold text-base text-gray-700">Bahasa Indonesia</span>
+                </div>
+                <span class="text-sm font-medium">EN</span>
+              </div>
+            </div>
+            <div class="drawer-bottom mt-auto border-t border-gray-200 dark:border-slate-900 pt-6 space-y-6 pb-20">
+              <button class="group relative flex items-center justify-center gap-2 w-full px-7 py-3 bg-blue-600 text-white font-medium rounded-xl overflow-hidden transition-all duration-300 hover:bg-blue-700 active:scale-[0.98] select-none shadow-md hover:shadow-lg">
+                <span class="relative z-10 tracking-wide text-sm transition-transform duration-300 ease-out">
+                  Login
+                </span>
+                <i class="bx bxs-door-open relative z-10 text-lg transition-transform duration-300 ease-out group-hover:translate-x-1"></i>
+              </button>
+              <div class="text-sm text-gray-500">
+                <div class="flex flex-wrap justify-center gap-x-4 gap-y-2 text-center">
+                  <a href="#" class="hover:text-blue-600 transition-colors">Tentang Kami</a>
+                  <span class="hidden sm:inline opacity-50">•</span>
+                  <a href="#" class="hover:text-blue-600 transition-colors">Kebijakan Privasi</a>
+                  <span class="hidden sm:inline opacity-50">•</span>
+                  <a href="#" class="hover:text-blue-600 transition-colors">Syarat & Ketentuan</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </nav>
+        <div class="relative z-10 max-w-7xl mx-auto py-40 px-4 pointer-events-none flex flex-col items-center justify-center min-h-screen">
+          <div class="text-center w-full">        
+            <div class="flex justify-start lg:justify-center">
+              <a href="index.php" id="revolusiBtn" class="pointer-events-auto inline-flex items-center justify-start md:justify-center w-fit px-7 py-3 border-2 border-gray-300/80 rounded-full mb-4 font-medium text-gray-700 bg-white dark:bg-neutral-950 dark:border-slate-900 dark:text-gray-200 transition-all duration-300 hover:bg-blue-100 hover:text-primary hover:border-blue-600">
+              <i class="bx bxs-sparkles-alt text-primary me-2"></i> Revolusi Portofolio Digital
+            </a>
+            </div>
+            <div id="hover-container" class="relative inline-block w-full pointer-events-auto">
+              <div id="cursor-image" class="fixed pointer-events-none w-32 h-32 rounded-2xl overflow-hidden border-4 border-white dark:border-slate-800 bg-white dark:bg-neutral-950 opacity-0 transition-opacity duration-200 z-50 -translate-x-1/2 -translate-y-1/2">
+                <img src="/assets/images/riziq.png" alt="Achmad Riziq" class="w-full h-full object-cover">
+              </div>
+              <h1 class="mb-6 text-5xl font-black tracking-tighter text-start lg:text-center text-heading text-[clamp(2.7rem,5vw,4rem)] cursor-pointer">
+                <span class="text-primary">Aku, Achmad Riziq Al Azzim</span> <br>
+                <span id="scramble-text" class="dark:text-gray-200">Website Developer</span>
+              </h1>
+            </div>
+            <p class="mb-8 text-slate-600 dark:text-gray-400 font-medium text-body text-start lg:text-center md:text-xl pointer-events-auto">
+              Perjalanan pengembangan diri dan mimpi yang tidak dibatasi<br>
+              oleh ruang dan waktu, untuk menciptakan masa depan penuh peluang & harapan.
+            </p>     
+            <div class="flex flex-col md:flex-row justify-start lg:justify-center mt-8 w-full lg:max-w-lg mx-auto gap-5 pointer-events-auto">
+              <a href="pelajari.html" class="group relative inline-flex items-center justify-center gap-3 w-full px-7 py-3.5 bg-primary text-white font-medium rounded-xl overflow-hidden transition-all duration-300 hover:bg-blue-700">
+                <span class="pointer-events-none absolute inset-0 before:absolute before:top-0 before:-left-full before:h-full before:w-1/3 before:skew-x-12 before:bg-gradient-to-r before:from-transparent before:via-white/60 before:to-transparent before:transition-all before:duration-700 group-hover:before:left-full"></span>
+                <span class="relative z-10">Pelajari</span>
+                <i class="fa-solid fa-arrow-right relative z-10 transition-transform duration-300 group-hover:translate-x-1"></i>
+              </a>
+              <a href="/assets/pdf/CV Riziq.pdf" class="inline-flex items-center justify-center w-full px-7 py-3.5 border-2 border-gray-300/80 rounded-xl font-medium text-gray-700 bg-white dark:bg-neutral-950 dark:border-slate-900 dark:hover:border-blue-600 dark:hover:text-blue-600 dark:text-gray-200 transition-all duration-300 hover:bg-blue-100 hover:text-blue-600 hover:border-blue-600">
+                Lihat detail
+              </a>
+            </div>
+          </div>
+        </div>
+        <div id="icon1" class="pointer-events-auto absolute top-52 left-48 z-10 hidden lg:flex items-center justify-center w-fit bg-gradient-to-br from-white to-blue-50 dark:from-slate-900 dark:to-slate-950 backdrop-blur-md ring-4 ring-blue-600/80 dark:ring-blue-600 px-4 py-3 rounded-full hover:-translate-y-2 hover:ring-blue-500/40 transition-all duration-300 cursor-pointer group">
+          <i class="bx bxl-tailwind-css text-2xl text-primary dark:text-blue-500 group-hover:rotate-12 transition-transform duration-300"></i>
+        </div>
+        <div id="icon2" class="pointer-events-auto absolute bottom-52 right-48 z-10 hidden lg:flex items-center justify-center w-fit bg-gradient-to-br from-white to-blue-50 dark:from-slate-900 dark:to-slate-950 backdrop-blur-md ring-4 ring-blue-600/80 dark:ring-blue-600 px-4 py-3 rounded-xl hover:-translate-y-2 hover:ring-blue-500/40 transition-all duration-300 cursor-pointer group">
+          <i class="bx bxs-brain text-2xl text-primary dark:text-blue-500 group-hover:rotate-12 transition-transform duration-300"></i>
+        </div>
+    </section>
+
+    <section id="skill" class="w-full max-w-7xl mx-auto py-20 px-4">
+      <div class="max-w-7xl mx-auto"> 
+     
+        <div class="flex justify-center">
+          <div>
+            <div class="flex w-fit justify-center items-center mx-auto">
+              <i class="bx bx-code-alt bg-primary px-4 p-3 rounded-xl mb-4 text-3xl text-white"></i>
+            </div>
+            <h1 class="text-[clamp(2.5rem,5vw,3rem)] dark:text-gray-200 text-center font-black text-slate-900 tracking-tighter uppercase mb-4">
+              Keahlian <span class="text-primary"> Utama.</span>
+            </h1>
+            <p class="mb-8 text-base dark:text-gray-400 font-medium text-center md:text-body md:text-lg">
+              Pengembangan diri, tidak dibatasi oleh ruang dan waktu. Tentukan pilihanmu.
+            </p>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap justify-center gap-3 mb-10">
+          <button onclick="openTab('tab-bahasa', this)" class="tab-btn bg-primary text-white border-2 dark:border-slate-900 dark:hover:bg-slate-900 px-6 py-2 rounded-full font-bold transition duration-300">
+            Bahasa
+          </button>
+          <button onclick="openTab('tab-framework', this)" class="tab-btn bg-gray-200 dark:bg-neutral-950 dark:text-gray-200 border-2 dark:border-slate-900 text-gray-700 hover:bg-gray-300 dark:hover:bg-slate-900 px-6 py-2 rounded-full font-bold transition duration-300">
+            Framework
+          </button>
+          <button onclick="openTab('tab-software', this)" class="tab-btn bg-gray-200 dark:bg-neutral-950 dark:text-gray-200 border-2 dark:border-slate-900 text-gray-700 hover:bg-gray-300 dark:hover:bg-slate-900 px-6 py-2 rounded-full font-bold transition duration-300">
+            Software
+          </button>
+        </div>
+
+        <div id="tab-bahasa" class="tab-content flex md:grid overflow-x-auto md:overflow-visible snap-x snap-mandatory md:snap-none gap-6 md:gap-8 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 pb-8 [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none]"> 
+          
+          <div class="group flex-none w-[85%] sm:w-[60%] md:w-auto snap-center p-8 border-2 border-gray-200 dark:border-slate-900 hover:border-blue-600 rounded-2xl shadow-sm transition duration-300 cursor-grab">
+            <div class="flex w-fit justify-center items-center mx-auto">
+              <i class="bx bxl-html5 bg-primary p-3 rounded-xl mb-4 text-3xl text-white"></i>
+            </div>
+            <div class="text-center">
+              <a href="#">
+                <h5 class="group-hover:text-primary dark:text-gray-200 mb-2 text-xl font-bold tracking-tight text-heading transition duration-300">HTML</h5>
+              </a>
+            </div>
+          </div>
+
+          <div class="group flex-none w-[85%] sm:w-[60%] md:w-auto snap-center p-8 border-2 border-gray-200 dark:border-slate-900 hover:border-blue-600 rounded-2xl shadow-sm transition duration-300 cursor-grab">
+            <div class="flex w-fit justify-center items-center mx-auto">
+              <i class="bx bxl-css3 bg-primary p-3 rounded-xl mb-4 text-3xl text-white"></i>
+            </div>
+            <div class="text-center">
+              <a href="#">
+                <h5 class="group-hover:text-primary dark:text-gray-200 mb-2 text-xl font-bold tracking-tight text-heading transition duration-300">CSS</h5>
+              </a>
+            </div>
+          </div>
+
+          <div class="group flex-none w-[85%] sm:w-[60%] md:w-auto snap-center p-8 border-2 border-gray-200 dark:border-slate-900 hover:border-blue-600 rounded-2xl shadow-sm transition duration-300 cursor-grab">
+            <div class="flex w-fit justify-center items-center mx-auto">
+              <i class="bx bxl-javascript bg-primary p-3 rounded-xl mb-4 text-3xl text-white"></i>
+            </div>
+            <div class="text-center">
+              <a href="#">
+                <h5 class="group-hover:text-primary dark:text-gray-200 mb-2 text-xl font-bold tracking-tight text-heading transition duration-300">JavaScript</h5>
+              </a>
+            </div>
+          </div>
+
+          <div class="group flex-none w-[85%] sm:w-[60%] md:w-auto snap-center p-8 border-2 border-gray-200 dark:border-slate-900 hover:border-blue-600 rounded-2xl shadow-sm transition duration-300 cursor-grab">
+            <div class="flex w-fit justify-center items-center mx-auto">
+              <i class="bx bxl-python bg-primary p-3 rounded-xl mb-4 text-3xl text-white"></i>
+            </div>
+            <div class="text-center">
+              <a href="#">
+                <h5 class="group-hover:text-primary dark:text-gray-200 mb-2 text-xl font-bold tracking-tight text-heading transition duration-300">Python</h5>
+              </a>
+            </div>
+          </div>
+
+          <div class="group flex-none w-[85%] sm:w-[60%] md:w-auto snap-center p-8 border-2 border-gray-200 dark:border-slate-900 hover:border-blue-600 rounded-2xl shadow-sm transition duration-300 cursor-grab">
+            <div class="flex w-fit justify-center items-center mx-auto">
+              <i class="bx bxl-c-plus-plus bg-primary p-3 rounded-xl mb-4 text-3xl text-white"></i>
+            </div>
+            <div class="text-center">
+              <a href="#">
+                <h5 class="group-hover:text-primary dark:text-gray-200 mb-2 text-xl font-bold tracking-tight text-heading transition duration-300">C++</h5>
+              </a>
+            </div>
+          </div>
+
+          <div class="group flex-none w-[85%] sm:w-[60%] md:w-auto snap-center p-8 border-2 border-gray-200 dark:border-slate-900 hover:border-blue-600 rounded-2xl shadow-sm transition duration-300 cursor-grab">
+            <div class="flex w-fit justify-center items-center mx-auto">
+              <i class="bx bxl-php bg-primary p-3 rounded-xl mb-4 text-3xl text-white"></i>
+            </div>
+            <div class="text-center">
+              <a href="#">
+                <h5 class="group-hover:text-primary dark:text-gray-200 mb-2 text-xl font-bold tracking-tight text-heading transition duration-300">PHP</h5>
+              </a>
+            </div>
+          </div>
+
+          <div class="group flex-none w-[85%] sm:w-[60%] md:w-auto snap-center p-8 border-2 border-gray-200 dark:border-slate-900 hover:border-blue-600 rounded-2xl shadow-sm transition duration-300 cursor-grab">
+            <div class="flex w-fit justify-center items-center mx-auto">
+              <i class="bx bxl-typescript bg-primary p-3 rounded-xl mb-4 text-3xl text-white"></i>
+            </div>
+            <div class="text-center">
+              <a href="#">
+                <h5 class="group-hover:text-primary dark:text-gray-200 mb-2 text-xl font-bold tracking-tight text-heading transition duration-300">TypeScript</h5>
+              </a>
+            </div>
+          </div>
+
+          <div class="group flex-none w-[85%] sm:w-[60%] md:w-auto snap-center p-8 border-2 border-gray-200 dark:border-slate-900 hover:border-blue-600 rounded-2xl shadow-sm transition duration-300 cursor-grab">
+            <div class="flex w-fit justify-center items-center mx-auto">
+              <i class="bx bxs-data bg-primary p-3 rounded-xl mb-4 text-3xl text-white"></i>
+            </div>
+            <div class="text-center">
+              <a href="#">
+                <h5 class="group-hover:text-primary dark:text-gray-200 mb-2 text-xl font-bold tracking-tight text-heading transition duration-300">SQL</h5>
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+        <div id="tab-framework" class="tab-content !hidden flex md:grid overflow-x-auto md:overflow-visible snap-x snap-mandatory md:snap-none gap-6 md:gap-8 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 pb-8 [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none]">
+          
+          <div class="group flex-none w-[85%] sm:w-[60%] md:w-auto snap-center p-8 border-2 border-gray-200 dark:border-slate-900 hover:border-blue-600 rounded-2xl shadow-sm transition duration-300 cursor-grab">
+            <div class="flex w-fit justify-center items-center mx-auto">
+              <i class="bx bxl-vuejs bg-primary p-3 rounded-xl mb-4 text-3xl text-white"></i>
+            </div>
+            <div class="text-center">
+              <a href="#">
+                <h5 class="group-hover:text-primary dark:text-gray-200 mb-2 text-xl font-bold tracking-tight text-heading transition duration-300">Vue</h5>
+              </a>
+            </div>
+          </div>
+
+          <div class="group flex-none w-[85%] sm:w-[60%] md:w-auto snap-center p-8 border-2 border-gray-200 dark:border-slate-900 hover:border-blue-600 rounded-2xl shadow-sm transition duration-300 cursor-grab">
+            <div class="flex w-fit justify-center items-center mx-auto">
+              <i class="bx bxl-tailwind-css bg-primary p-3 rounded-xl mb-4 text-3xl text-white"></i>
+            </div>
+            <div class="text-center">
+              <a href="#">
+                <h5 class="group-hover:text-primary dark:text-gray-200 mb-2 text-xl font-bold tracking-tight text-heading transition duration-300">Tailwind</h5>
+              </a>
+            </div>
+          </div>
+
+          <div class="group flex-none w-[85%] sm:w-[60%] md:w-auto snap-center p-8 border-2 border-gray-200 dark:border-slate-900 hover:border-blue-600 rounded-2xl shadow-sm transition duration-300 cursor-grab">
+            <div class="flex w-fit justify-center items-center mx-auto">
+              <i class="bx bxl-bootstrap bg-primary p-3 rounded-xl mb-4 text-3xl text-white"></i>
+            </div>
+            <div class="text-center">
+              <a href="#">
+                <h5 class="group-hover:text-primary dark:text-gray-200 mb-2 text-xl font-bold tracking-tight text-heading transition duration-300">Bootstrap</h5>
+              </a>
+            </div>
+          </div>
+
+          <div class="group flex-none w-[85%] sm:w-[60%] md:w-auto snap-center p-8 border-2 border-gray-200 dark:border-slate-900 hover:border-blue-600 rounded-2xl shadow-sm transition duration-300 cursor-grab">
+            <div class="flex w-fit justify-center items-center mx-auto">
+              <i class="bx bxl-react bg-primary p-3 rounded-xl mb-4 text-3xl text-white"></i>
+            </div>
+            <div class="text-center">
+              <a href="#">
+                <h5 class="group-hover:text-primary dark:text-gray-200 mb-2 text-xl font-bold tracking-tight text-heading transition duration-300">React</h5>
+              </a>
+            </div>
+          </div>
+
+          <div class="group flex-none w-[85%] sm:w-[60%] md:w-auto snap-center p-8 border-2 border-gray-200 dark:border-slate-900 hover:border-blue-600 rounded-2xl shadow-sm transition duration-300 cursor-grab">
+            <div class="flex w-fit justify-center items-center mx-auto">
+              <i class="fa-brands fa-laravel fa-width-auto bg-primary p-3 rounded-xl mb-4 text-3xl text-white"></i>
+            </div>
+            <div class="text-center">
+              <a href="#">
+                <h5 class="group-hover:text-primary dark:text-gray-200 mb-2 text-xl font-bold tracking-tight text-heading transition duration-300">Laravel</h5>
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+        <div id="tab-software" class="tab-content !hidden flex md:grid overflow-x-auto md:overflow-visible snap-x snap-mandatory md:snap-none gap-6 md:gap-8 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 pb-8 [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none]">
+          
+          <div class="group flex-none w-[85%] sm:w-[60%] md:w-auto snap-center p-8 border-2 border-gray-200 dark:border-slate-900 hover:border-blue-600 rounded-2xl shadow-sm transition duration-300 cursor-grab">
+            <div class="flex w-fit justify-center items-center mx-auto">
+              <i class="bx bxl-github fa-width-auto bg-primary p-3 rounded-xl mb-4 text-3xl text-white"></i>
+            </div>
+            <div class="text-center">
+              <a href="#">
+                <h5 class="group-hover:text-primary dark:text-gray-200 mb-2 text-xl font-bold tracking-tight text-heading transition duration-300">GitHub</h5>
+              </a>
+            </div>
+          </div>
+
+          <div class="group flex-none w-[85%] sm:w-[60%] md:w-auto snap-center p-8 border-2 border-gray-200 dark:border-slate-900 hover:border-blue-600 rounded-2xl shadow-sm transition duration-300 cursor-grab">
+            <div class="flex w-fit justify-center items-center mx-auto">
+              <i class="bx bxl-visual-studio bg-primary p-3 rounded-xl mb-4 text-3xl text-white"></i>
+            </div>
+            <div class="text-center">
+              <a href="#">
+                <h5 class="group-hover:text-primary dark:text-gray-200 mb-2 text-xl font-bold tracking-tight text-heading transition duration-300">VS Code</h5>
+              </a>
+            </div>
+          </div>
+
+          <div class="group flex-none w-[85%] sm:w-[60%] md:w-auto snap-center p-8 border-2 border-gray-200 dark:border-slate-900 hover:border-blue-600 rounded-2xl shadow-sm transition duration-300 cursor-grab">
+            <div class="flex w-fit justify-center items-center mx-auto">
+              <i class="bx bxl-figma bg-primary p-3 rounded-xl mb-4 text-3xl text-white"></i>
+            </div>
+            <div class="text-center">
+              <a href="#">
+                <h5 class="group-hover:text-primary dark:text-gray-200 mb-2 text-xl font-bold tracking-tight text-heading transition duration-300">Figma</h5>
+              </a>
+            </div>
+          </div>
+
+          <div class="group flex-none w-[85%] sm:w-[60%] md:w-auto snap-center p-8 border-2 border-gray-200 dark:border-slate-900 hover:border-blue-600 rounded-2xl shadow-sm transition duration-300 cursor-grab">
+            <div class="flex w-fit justify-center items-center mx-auto">
+              <i class="bx bxl-android bg-primary p-3 rounded-xl mb-4 text-3xl text-white"></i>
+            </div>
+            <div class="text-center">
+              <a href="#">
+                <h5 class="group-hover:text-primary dark:text-gray-200 mb-2 text-xl font-bold tracking-tight text-heading transition duration-300">Android Studio</h5>
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <section id="process" class="w-full min-h-screen py-24 px-4 sm:px-6 md:px-36">
+      <div class="container mx-auto max-w-7xl"> 
+        <div class="text-center mb-16">
+            <h2 class="text-[clamp(2.5rem,5vw,4rem)] font-black text-slate-900 dark:text-gray-200 tracking-tighter uppercase mb-4">
+              Tahapan <span class="text-[#2563eb]">Belajar.</span>
+            </h2>
+            <p class="text-slate-600 dark:text-gray-400 text-lg font-medium">
+              Langkah konkrit dari sekedar ide ke solusi nyata.
+            </p>
+        </div>
+        <div class="relative">
+          <div class="hidden md:block absolute top-[60px] left-8 right-8 h-1 bg-slate-100 dark:bg-slate-600"></div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 xl:grid-cols-4 gap-8">
+              <div class="group relative flex flex-col items-center md:items-start text-center md:text-left opacity-100 transform-none cursor-pointer">
+                  <div class="w-16 h-16 rounded-full bg-white dark:bg-neutral-950 border-4 border-slate-100 dark:border-slate-600 flex items-center justify-center relative z-10 mb-6 text-[#0066FF] mx-auto md:mx-0">
+                    <i class="bx bxs-education text-2xl group-hover:hidden transition duration-300 ease-in-out"></i>
+                    <i class="bx bxs-school text-2xl hidden group-hover:block transition duration-300 ease-in-out"></i>
+                  </div>
+                  <div class="text-5xl font-black text-slate-100 absolute top-2 right-4 group-hover:text-[#2563eb] md:group-hover:translate-x-5 transition duration-300 ease-out md:right-auto md:left-12 -z-0 select-none pointer-events-none">01</div>
+                      <h3 class="text-xl font-black text-neutral-900 dark:text-gray-600 group-hover:text-[#2563eb] transition duration-300 ease-out tracking-tight mb-2 relative z-10">Awal Belajar</h3>
+                  <p class="text-neutral-400 text-sm font-medium leading-relaxed relative z-10">
+                      Mengenal dasar pemrograman dan web development.
+                  </p>
+              </div>
+
+              <div class="group relative flex flex-col items-center md:items-start text-center md:text-left opacity-100 transform-none cursor-pointer">
+                  <div class="w-16 h-16 rounded-full bg-white dark:bg-neutral-950 border-4 border-slate-100 dark:border-slate-600 flex items-center justify-center relative z-10 mb-6 text-[#0066FF] mx-auto md:mx-0">
+                      <i class="bx bxs-robot text-2xl group-hover:hidden transition duration-300 ease-in-out"></i>
+                      <i class="bx bxs-brain text-2xl hidden group-hover:block transition duration-300 ease-in-out"></i>
+                  </div>
+                      <div class="text-5xl font-black text-slate-100 absolute top-2 right-4 group-hover:text-[#2563eb] md:group-hover:translate-x-5 transition duration-300 ease-out md:right-auto md:left-12 -z-0 select-none pointer-events-none">02</div>
+                  <h3 class="text-xl font-black text-neutral-900 dark:text-gray-600 group-hover:text-[#2563eb] transition duration-300 ease-out tracking-tight mb-2 relative z-10">Eksplorasi Teknologi</h3>
+                  <p class="text-neutral-400 text-sm font-medium leading-relaxed relative z-10">
+                      Belajar Laravel, Tailwind CSS, JavaScript, dan MySQL.
+                  </p>
+              </div>
+
+                  <div class="hidden md:block xl:hidden absolute bottom-[105px] left-8 right-8 h-1 bg-slate-100 dark:border-slate-600"></div>
+
+              <div class="group relative flex flex-col items-center md:items-start text-center md:text-left opacity-100 transform-none cursor-pointer">
+                  <div class="w-16 h-16 rounded-full bg-white dark:bg-neutral-950 border-4 border-slate-100 dark:border-slate-600 flex items-center justify-center relative z-10 mb-6 text-[#0066FF] mx-auto md:mx-0">
+                      <i class="bx bxs-rocket text-2xl group-hover:hidden transition duration-300 ease-in-out"></i>
+                      <i class="bx bxs-fire text-2xl hidden group-hover:block transition duration-300 ease-in-out"></i>
+                  </div>
+                      <div class="text-5xl font-black text-slate-100 absolute top-2 right-4 group-hover:text-[#2563eb] md:group-hover:translate-x-5 transition duration-300 md:right-auto md:left-12 -z-0 select-none pointer-events-none">03</div>
+                  <h3 class="text-xl font-black text-neutral-900 dark:text-gray-600 group-hover:text-[#2563eb] transition duration-300 ease-out tracking-tight mb-2 relative z-10">Pengalaman</h3>
+                  <p class="text-neutral-400 text-sm font-medium leading-relaxed relative z-10">
+                      Mengerjakan berbagai proyek untuk meningkatkan kemampuan.
+                  </p>
+              </div>
+
+              <div class="group relative flex flex-col items-center md:items-start text-center md:text-left opacity-100 transform-none cursor-pointer">
+                  <div class="w-16 h-16 rounded-full bg-white dark:bg-neutral-950 border-4 border-slate-100 dark:border-slate-600 flex items-center justify-center relative z-10 mb-6 text-[#0066FF] mx-auto md:mx-0">
+                      <i class="bx bxs-sparkles text-2xl group-hover:hidden transition duration-300 ease-in-out"></i>
+                      <i class="bx bxs-book text-2xl hidden group-hover:block transition duration-300 ease-in-out"></i>
+                  </div>
+                  <div class="text-5xl font-black text-slate-100 absolute top-2 right-4 group-hover:text-[#2563eb] md:group-hover:translate-x-5 transition duration-300 md:right-auto md:left-12 -z-0 select-none pointer-events-none">04</div>
+                      <h3 class="text-xl font-black text-neutral-900 dark:text-gray-600 group-hover:text-[#2563eb] transition duration-300 ease-out tracking-tight mb-2 relative z-10">Masa Depan</h3>
+                  <p class="text-neutral-400 text-sm font-medium leading-relaxed relative z-10">
+                      Terus berkembang dan menciptakan aplikasi yang bermanfaat.
+                  </p>
+              </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="w-full max-w-5xl mx-auto px-4 pb-10">
+      <div class="flex justify-center mb-14">
+        <div>
+          <div class="flex w-fit justify-center items-center mx-auto h-20">
+            <svg class="group-hover:hidden" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 600" width="500" height="600" style="width: 100%; height: 100%;">
+              <defs><clipPath id="element_clip_hero"><rect width="500" height="600" x="0" y="0"></rect></clipPath></defs>
+              <g clip-path="url(#element_clip_hero)">
+                <g transform="matrix(-1.4576, 0, 0, 1.4576, 265.367, 317.039)"><path fill="#2563eb" d="M124.872,-2.098 C121.933,-31.071 121.463,-58.981 113.863,-83.37 C81.313,-222.739 -107.797,-222.6 -145.633,-84.076 C-201.448,150.349 133.689,84.831 124.872,-2.098z"></path><path fill="#2563eb" d="M-9.994,160.678 C7.798,54.302 -74.528,-129.561 -145.633,-84.076 C-151.149,-63.764 -172.644,34.713 -119.418,131.246 C-95.27,175.043 -27.933,217.214 -9.994,160.678z"></path><path fill="#2563eb" d="M-9.994,160.677 C51.057,211.092 133.831,189.493 94.958,103.345 C94.958,103.345 29.176,-50.213 -20.944,-22.834 C-74.722,6.544 -64.237,96.151 -9.994,160.677z"></path><path fill="#2563eb" d="M100.242,105.752 C100.242,105.757 100.242,105.736 100.242,105.736 C156.154,126.169 161.723,86.208 149.883,66.353 C112.421,3.534 128.201,-32.828 113.863,-83.37 C81.313,-222.739 -15.528,40.717 100.242,105.752z"></path></g>
+                <g transform="matrix(1.4576, 0, 0, 1.4576, 281.292, 263.3)"><path fill="#ffffff" d="M-18.456,-0.001 C-18.456,11.057 -16.138,29.607 -0.615,29.607 C-0.615,29.607 -0.612,29.607 -0.612,29.607 C11.327,29.607 18.456,18.54 18.456,-0.001 C18.456,-9.814 16.48,-17.707 12.741,-22.831 C9.459,-27.328 4.807,-29.607 -0.615,-29.607 C-6.037,-29.607 -10.3,-27.363 -13.28,-22.94 C-16.667,-17.913 -18.456,-9.98 -18.456,-0.001z"></path></g>
+                <g transform="matrix(1.4576, 0, 0, 1.4576, 347.189, 263.3)"><path fill="#ffffff" d="M-18.456,-0.001 C-18.456,11.057 -16.138,29.607 -0.615,29.607 C-0.615,29.607 -0.612,29.607 -0.612,29.607 C11.327,29.607 18.456,18.54 18.456,-0.001 C18.456,-9.814 16.48,-17.707 12.741,-22.831 C9.459,-27.328 4.807,-29.607 -0.615,-29.607 C-6.037,-29.607 -10.3,-27.363 -13.28,-22.94 C-16.667,-17.913 -18.456,-9.98 -18.456,-0.001z"></path></g>
+              </g>
+            </svg>
+          </div>
+          <h2 class="text-[clamp(2.5rem,5vw,3.5rem)] text-center font-black text-slate-900 dark:text-gray-200 tracking-tighter uppercase mb-4">
+            Tentang <span class="text-primary">Saya.</span>
+          </h2>
+          <p class="text-slate-600 text-lg font-medium text-center">
+            Sedikit cerita di balik RiziqDev.
+          </p>
+        </div>
+      </div>
+      <div class="group overflow-hidden transition-colors duration-300">
+        <div class="relative h-72 lg:h-96 w-full overflow-hidden">
+          <div class="absolute inset-0 flex flex-col items-center justify-center text-center pointer-events-none select-none z-0">
+            <p class="text-6xl lg:text-8xl font-black uppercase text-slate-200/70 tracking-tighter leading-[0.85] transition-colors duration-300 group-hover:text-blue-600/80 dark:group-hover:text-blue-600">
+              Achmad<br>Riziq
+            </p>
+          </div>
+          <svg class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 dark:-translate-y-1/2 h-[70%] w-auto select-none pointer-events-auto cursor-pointer z-0 text-gray-200 dark:text-slate-900 hover:text-blue-200 dark:hover:text-blue-950 transition-colors duration-300" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 600" width="500" height="600">
+              <defs>
+                <clipPath id="element_clip_profile">
+                  <rect width="500" height="600" x="0" y="0"></rect>
+                </clipPath>
+              </defs>
+              <g clip-path="url(#element_clip_profile)" opacity="0.6">
+                <g transform="matrix(1.4576, 0, 0, 1.4576, 235, 317.039)">
+                  <path fill="currentColor" d="M124.872,-2.098 C121.933,-31.071 121.463,-58.981 113.863,-83.37 C81.313,-222.739 -107.797,-222.6 -145.633,-84.076 C-201.448,150.349 133.689,84.831 124.872,-2.098z"></path>
+                  <path fill="currentColor" d="M-9.994,160.678 C7.798,54.302 -74.528,-129.561 -145.633,-84.076 C-151.149,-63.764 -172.644,34.713 -119.418,131.246 C-95.27,175.043 -27.933,217.214 -9.994,160.678z"></path>
+                  <path fill="currentColor" d="M-9.994,160.677 C51.057,211.092 133.831,189.493 94.958,103.345 C94.958,103.345 29.176,-50.213 -20.944,-22.834 C-74.722,6.544 -64.237,96.151 -9.994,160.677z"></path>
+                  <path fill="currentColor" d="M100.242,105.752 C100.242,105.757 100.242,105.736 100.242,105.736 C156.154,126.169 161.723,86.208 149.883,66.353 C112.421,3.534 128.201,-32.828 113.863,-83.37 C81.313,-222.739 -15.528,40.717 100.242,105.752z"></path>
+                </g>
+                <g transform="matrix(1.4576, 0, 0, 1.4576, 155, 263.3)">
+                  <path class="text-white dark:text-slate-800" fill="currentColor" d="M-18.456,-0.001 C-18.456,11.057 -16.138,29.607 -0.615,29.607 C-0.615,29.607 -0.612,29.607 -0.612,29.607 C11.327,29.607 18.456,18.54 18.456,-0.001 C18.456,-9.814 16.48,-17.707 12.741,-22.831 C9.459,-27.328 4.807,-29.607 -0.615,-29.607 C-6.037,-29.607 -10.3,-27.363 -13.28,-22.94 C-16.667,-17.913 -18.456,-9.98 -18.456,-0.001z"></path>
+                </g>
+                <g transform="matrix(1.4576, 0, 0, 1.4576, 220, 263.3)">
+                  <path class="text-white dark:text-slate-800" fill="currentColor" d="M-18.456,-0.001 C-18.456,11.057 -16.138,29.607 -0.615,29.607 C-0.615,29.607 -0.612,29.607 -0.612,29.607 C11.327,29.607 18.456,18.54 18.456,-0.001 C18.456,-9.814 16.48,-17.707 12.741,-22.831 C9.459,-27.328 4.807,-29.607 -0.615,-29.607 C-6.037,-29.607 -10.3,-27.363 -13.28,-22.94 C-16.667,-17.913 -18.456,-9.98 -18.456,-0.001z"></path>
+                </g>
+              </g>
+          </svg>
+          <div class="absolute inset-0 flex items-center justify-center z-10">
+            <img
+              class="h-[95%] w-auto object-contain mix-blend-multiply transition-transform duration-300 group-hover:scale-105"
+              alt="Foto Achmad Riziq"
+              loading="lazy"
+              src="/assets/images/riziq.png">
+          </div>
+          <div class="hidden sm:flex absolute left-4 md:left-8 top-0 bottom-0 z-20 flex-col items-center justify-center gap-10">
+            <i class="bx bxl-vuejs text-3xl text-primary/70 dark:text-blue-600 hover:text-primary hover:-translate-y-1 transition-all duration-300 cursor-pointer"></i>
+            <i class="bx bxl-tailwind-css text-3xl text-primary/50 dark:text-blue-600 hover:text-primary hover:-translate-y-1 transition-all duration-300 cursor-pointer"></i>
+            <i class="bx bxl-javascript text-3xl text-primary/70 dark:text-blue-600 hover:text-primary hover:-translate-y-1 transition-all duration-300 cursor-pointer"></i>
+          </div>
+          <div class="hidden sm:flex absolute right-4 md:right-8 top-0 bottom-0 z-20 flex-col items-center justify-center gap-10">
+            <div class="text-center">
+              <span class="block text-2xl font-black text-primary leading-none">3+</span>
+              <span class="block text-[10px] font-bold uppercase tracking-widest text-slate-400 mt-1">Tahun</span>
+            </div>
+            <div class="text-center">
+              <span class="block text-2xl font-black text-primary leading-none">12+</span>
+              <span class="block text-[10px] font-bold uppercase tracking-widest text-slate-400 mt-1">Projek</span>
+            </div>
+            <div class="text-center">
+              <span class="block text-2xl font-black text-primary leading-none">8+</span>
+              <span class="block text-[10px] font-bold uppercase tracking-widest text-slate-400 mt-1">Skill</span>
+            </div>
+          </div>
+        </div>
+        <div class="p-6 md:p-8 text-center md:text-left">
+          <h3 class="text-lg md:text-2xl font-black uppercase text-slate-900 dark:text-gray-200 tracking-tighter leading-none">
+            Achmad Riziq Al Azzim
+          </h3>
+          <p class="font-mono text-sm md:text-base font-bold uppercase tracking-widest text-slate-400 mt-3">
+            Founder &amp; CEO
+          </p>
+          <div class="flex flex-wrap justify-center md:justify-start gap-4 mt-8">
+            <a href="https://www.instagram.com/rzzq_az/" target="_blank" title="View Profile"
+              class="inline-flex items-center gap-2 px-6 py-3 bg-primary hover:bg-blue-700 text-white font-mono text-xs md:text-sm font-bold uppercase rounded-md transition-colors">
+              <span>@riziq_az</span>
+              <i class="bx bxl-instagram text-sm"></i>
+            </a>
+            <a href="#project"
+              class="inline-flex items-center px-6 py-3 border-2 border-slate-200 hover:border-blue-600 hover:text-primary text-slate-700 font-mono text-xs md:text-sm font-bold uppercase rounded-md transition-colors bg-white">
+              View Project
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="stacking-section" class="w-full flex items-center justify-center px-5 my-32">
+      <div class="cards-wrapper relative w-full max-w-[860px] h-[550px] sm:h-[320px]">
+        <div class="card-item absolute top-0 left-0 w-full bg-white dark:bg-neutral-950 rounded-2xl flex flex-col sm:flex-row overflow-hidden border-2 border-slate-200 dark:border-slate-900 transition-all duration-300 hover:border-blue-600 dark:hover:border-blue-500 shadow-sm">
+          <div class="bg-slate-50 dark:bg-slate-800/50 sm:w-[30%] flex-none flex flex-col items-center justify-center gap-4 py-10 px-6 sm:border-r border-slate-200 dark:border-slate-900 relative">
+            <span class="absolute top-4 left-4 text-[11px] font-bold text-slate-300 dark:text-slate-600 tracking-widest">01</span>
+            <div class="bg-blue-600 w-20 h-20 rounded-2xl flex justify-center items-center shadow-md">
+              <i class="bx bxs-backpack text-4xl text-white"></i>
+            </div>
+            <div class="flex flex-col items-center">
+              <span class="text-2xl font-extrabold text-slate-900 dark:text-white">100%</span>
+              <span class="text-[11px] text-slate-400 font-medium uppercase tracking-wide">Selesai</span>
+            </div>
+          </div>
+          <div class="p-8 sm:p-9 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-3 mb-3">
+                <span class="px-3 py-1 bg-blue-50 dark:bg-blue-950/50 text-blue-700 dark:text-blue-400 text-xs font-bold uppercase tracking-wider rounded-md">Sekolah Dasar</span>
+                <span class="text-slate-400 text-sm font-medium">2015 - 2021</span>
+              </div>
+              <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white mb-2 tracking-tight">SD 010 Kota Samarinda</h2>
+              <p class="text-slate-500 dark:text-slate-400 text-sm sm:text-base leading-relaxed font-normal mb-4">
+                Menyelesaikan pendidikan dasar dengan fokus pada pembentukan karakter dan dasar akademik.
+              </p>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-3 py-1 bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs font-semibold rounded-full flex items-center gap-1"><i class="bx bxs-medal text-blue-500"></i> Juara Kelas 6 thn+</span>
+                <span class="px-3 py-1 bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs font-semibold rounded-full flex items-center gap-1"><i class="bx bxs-group text-blue-500"></i> Paskib</span>
+                <span class="px-3 py-1 bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs font-semibold rounded-full flex items-center gap-1"><i class="bx bxs-basketball text-blue-500"></i> Ekskul Olahraga</span>
+              </div>
+            </div>
+            <div class="mt-6 flex items-center justify-end">
+              <a href="https://sekolah.data.kemendikdasmen.go.id/profil-sekolah/C028627E-30F5-E011-8C55-955E3CF05D7A" class="inline-flex items-center gap-2 px-5 py-2.5 bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold rounded-xl transition-colors duration-200 cursor-pointer shadow-md">
+                <span>Selengkapnya</span>
+                <i class="bx bx-right-arrow-alt"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-item absolute top-0 left-0 w-full bg-white dark:bg-neutral-950 rounded-2xl flex flex-col sm:flex-row overflow-hidden border-2 border-slate-200 dark:border-slate-900 transition-all duration-300 hover:border-blue-600 dark:hover:border-blue-500 shadow-sm">
+          <div class="bg-slate-50 dark:bg-slate-800/50 sm:w-[30%] flex-none flex flex-col items-center justify-center gap-4 py-10 px-6 sm:border-r border-slate-200 dark:border-slate-900 relative">
+            <span class="absolute top-4 left-4 text-[11px] font-bold text-slate-300 dark:text-slate-600 tracking-widest">02</span>
+            <div class="bg-blue-600 w-20 h-20 rounded-2xl flex justify-center items-center shadow-md">
+              <i class="bx bxs-school text-4xl text-white"></i>
+            </div>
+            <div class="flex flex-col items-center">
+              <span class="text-2xl font-extrabold text-slate-900 dark:text-white">100%</span>
+              <span class="text-[11px] text-slate-400 font-medium uppercase tracking-wide">Selesai</span>
+            </div>
+          </div>
+          <div class="p-8 sm:p-9 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-3 mb-3">
+                <span class="px-3 py-1 bg-blue-50 dark:bg-blue-950/50 text-blue-700 dark:text-blue-400 text-xs font-bold uppercase tracking-wider rounded-md">Sekolah Menengah Pertama</span>
+                <span class="text-slate-400 text-sm font-medium">2021 - 2024</span>
+              </div>
+              <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white mb-2 tracking-tight">SMP Negeri 4 Samarinda</h2>
+              <p class="text-slate-500 dark:text-slate-400 text-sm sm:text-base leading-relaxed font-normal mb-4">
+                Mengembangkan kemampuan sosial, organisasi, serta prestasi akademik di tingkat menengah.
+              </p>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-3 py-1 bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs font-semibold rounded-full flex items-center gap-1"><i class="bx bxs-crown text-blue-500"></i>Juara Kelas</span>
+                <span class="px-3 py-1 bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs font-semibold rounded-full flex items-center gap-1"><i class="bx bxs-trophy text-blue-500"></i> Lomba Cerdas Cermat</span>
+                <span class="px-3 py-1 bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs font-semibold rounded-full flex items-center gap-1"><i class="bx bxs-code-alt text-blue-500"></i> Klub Komputer</span>
+              </div>
+            </div>
+            <div class="mt-6 flex items-center justify-end">
+              <a href="https://smpn4samarinda.sch.id/" class="inline-flex items-center gap-2 px-5 py-2.5 bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold rounded-xl transition-colors duration-200 cursor-pointer shadow-md">
+                <span>Selengkapnya</span>
+                <i class="bx bx-right-arrow-alt"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-item absolute top-0 left-0 w-full bg-white dark:bg-neutral-950 rounded-2xl flex flex-col sm:flex-row overflow-hidden border-2 border-blue-600 dark:border-blue-500 transition-all duration-300 shadow-sm">
+          <div class="bg-blue-50 dark:bg-blue-950/40 sm:w-[30%] flex-none flex flex-col items-center justify-center gap-4 py-10 px-6 sm:border-r border-blue-100 dark:border-slate-900 relative">
+            <span class="absolute top-4 left-4 text-[11px] font-bold text-blue-300 dark:text-blue-500 tracking-widest">03</span>
+            <span class="absolute top-4 right-4 px-2 py-0.5 bg-blue-600 text-white text-[10px] font-bold rounded-full">Sekarang</span>
+            <div class="bg-blue-600 w-20 h-20 rounded-2xl flex justify-center items-center shadow-md">
+              <i class="bx bxs-graduation text-4xl text-white"></i>
+            </div>
+            <div class="flex flex-col items-center">
+              <span class="text-2xl font-extrabold text-slate-900 dark:text-white">65%</span>
+              <span class="text-[11px] text-slate-400 font-medium uppercase tracking-wide">Berjalan</span>
+            </div>
+          </div>
+          <div class="p-8 sm:p-9 flex-1 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-3 mb-3">
+                <span class="px-3 py-1 bg-blue-50 dark:bg-blue-950/50 text-blue-700 dark:text-blue-400 text-xs font-bold uppercase tracking-wider rounded-md">Sekolah Menengah Kejuruan</span>
+                <span class="text-slate-400 text-sm font-medium">2024 - Sekarang</span>
+              </div>
+              <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white mb-2 tracking-tight">SMK Negeri 7 Samarinda</h2>
+              <p class="text-slate-500 dark:text-slate-400 text-sm sm:text-base leading-relaxed font-normal mb-4">
+                Fokus mendalami penjurusan studi dan mempersiapkan diri menuju jenjang pendidikan tinggi.
+              </p>
+              <div class="flex flex-wrap gap-2">
+                <span class="px-3 py-1 bg-white dark:bg-slate-800 border border-blue-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 text-xs font-semibold rounded-full flex items-center gap-1"><i class="bx bxs-laptop text-blue-500"></i> Rekayasa Perangkat Lunak</span>
+                <span class="px-3 py-1 bg-white dark:bg-slate-800 border border-blue-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 text-xs font-semibold rounded-full flex items-center gap-1"><i class="bx bxs-award text-blue-500"></i> Lomba Web Design</span>
+                <span class="px-3 py-1 bg-white dark:bg-slate-800 border border-blue-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 text-xs font-semibold rounded-full flex items-center gap-1"><i class="bx bxs-briefcase-alt text-blue-500"></i> Magang Industri</span>
+              </div>
+            </div>
+            <div class="mt-6 flex items-center justify-end">
+              <a href="https://www.smkn7-smr.sch.id/" class="inline-flex items-center gap-2 px-5 py-2.5 bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold rounded-xl transition-colors duration-200 cursor-pointer shadow-md">
+                <span>Selengkapnya</span>
+                <i class="bx bx-right-arrow-alt"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="video-section" class="w-full py-10 md:py-16 px-4 overflow-hidden">
+        <div id="video-container" class="w-full flex items-center justify-center relative">
+            
+            <div id="video-wrapper" class="w-[35vw] max-w-none aspect-video rounded-[2rem] overflow-hidden border border-gray-800 dark:border-slate-900 bg-black relative shadow-2xl">
+                
+                <video 
+                    class="w-full h-full object-cover" 
+                    autoplay 
+                    muted 
+                    loop 
+                    playsinline>
+                    <source src="assets/video/ssstik.io_@heymemory25_1782531904686.mp4" type="video/mp4">
+                    Browser Anda tidak Mendukung tag Video.
+                </video>
+
+                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent flex items-end p-5 sm:p-8 md:p-12">
+                    <div>
+                        <span class="text-blue-500 text-[10px] sm:text-xs font-bold uppercase tracking-widest">Immersive View</span>
+                        <h2 class="text-lg sm:text-2xl md:text-3xl font-black text-white mt-1 sm:mt-2">Kota Samarinda 2026</h2>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="project" class="w-full max-w-7xl mx-auto py-16 sm:py-20 px-4 overflow-hidden">
+      <div class="max-w-7xl mx-auto">
+        <div class="flex justify-center mt-16 mb-12">
+          <div class="max-w-xl text-center">
+            <div class="flex w-fit justify-center items-center mx-auto">
+              <i class="bx bxs-folder-open bg-blue-600 px-4 p-3 rounded-xl mb-4 text-3xl text-white shadow-md"></i>
+            </div>
+            <h1 class="text-[clamp(2rem,4vw,3rem)] font-black text-slate-900 dark:text-gray-100 tracking-tighter uppercase mb-3 sm:mb-4">
+              Projek <span class="text-blue-600 dark:text-blue-500">Terbaru.</span>
+            </h1>
+            <p class="text-sm sm:text-base md:text-lg font-medium text-slate-600 dark:text-slate-400">
+              Sekilas tampilan dari beberapa produk yang sudah saya bangun.
+            </p>
+          </div>
+        </div>
+        <div class="group relative w-full max-w-4xl mx-auto h-[320px] sm:h-[420px] md:h-[500px] [perspective:1200px] sm:[perspective:1400px] flex items-center justify-center">
+          <div class="relative w-full h-full flex items-center justify-center transition-all duration-700 ease-out [transform-style:preserve-3d] [transform:rotateX(30deg)] sm:[transform:rotateX(40deg)] group-hover:[transform:rotateX(0deg)]">
+            <div class="absolute w-[75%] sm:w-[55%] md:w-[50%] aspect-video rounded-xl sm:rounded-2xl overflow-hidden border-2 border-slate-200 dark:border-slate-700 group-hover:border-blue-500 bg-white dark:bg-slate-800 z-10 shadow-lg sm:shadow-xl transition-all duration-500 ease-out -translate-x-8 sm:-translate-x-28 group-hover:-translate-x-16 sm:group-hover:-translate-x-40 group-hover:-rotate-6">
+              <img src="/assets/images/projek3.png" alt="Projek Kiri" class="w-full h-full object-cover">
+            </div>
+            <div class="absolute w-[75%] sm:w-[55%] md:w-[50%] aspect-video rounded-xl sm:rounded-2xl overflow-hidden border-2 border-slate-200 dark:border-slate-700 group-hover:border-blue-500 bg-white dark:bg-slate-800 z-10 shadow-lg sm:shadow-xl transition-all duration-500 ease-out translate-x-8 sm:translate-x-28 group-hover:translate-x-16 sm:group-hover:translate-x-40 group-hover:rotate-6">
+              <img src="/assets/images/projek2.png" alt="Projek Kanan" class="w-full h-full object-cover">
+            </div>
+            <div class="absolute w-[75%] sm:w-[55%] md:w-[50%] aspect-video rounded-xl sm:rounded-2xl overflow-hidden border-2 border-blue-600 dark:border-blue-500 bg-white dark:bg-slate-800 z-20 shadow-[0_20px_40px_-10px_rgba(0,0,0,0.3)] sm:shadow-[0_25px_50px_-12px_rgba(0,0,0,0.35)] transition-all duration-500 ease-out group-hover:-translate-y-6 sm:group-hover:-translate-y-8 group-hover:scale-105 group-hover:shadow-2xl">
+              <img src="/assets/images/projek1.png" alt="Projek Utama" class="w-full h-full object-cover">
+              <span class="absolute top-3 left-3 sm:top-4 sm:left-4 px-2.5 py-1 sm:px-3 sm:py-1.5 bg-blue-600 text-white text-[10px] sm:text-xs font-bold uppercase tracking-wider rounded-md shadow-md">Featured</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="Q&A">
+      <div class="flex justify-center my-16">
+        <div>
+          <div class="flex justify-center">
+            <div class="flex w-fit justify-center items-center mx-auto">
+              <i class="bx bx-info-octagon bg-primary px-4 p-3 rounded-xl mb-4 text-3xl text-white"></i>
+            </div>
+          </div>
+          <h1 class="text-[clamp(2.5rem,5vw,3rem)] text-center font-black text-slate-900 dark:text-gray-200 tracking-tighter uppercase mb-4">
+              Informasi <span class="text-primary"> & QNA.</span>
+            </h1>
+          <p class="mb-8 text-base font-medium text-slate-600 dark:text-gray-200 font-medium text-body md:text-xl dark:text-gray-200">
+            Dapatkan informasi inti serta QNA tentang pertanyaan umum.
+          </p>
+        </div>
+      </div>
+      <div class="w-full max-w-5xl mx-auto px-4 space-y-6">
+      
+      <div
+        id="accordion-color-1"
+        data-accordion="collapse"
+        data-active-classes="bg-black/5 dark:bg-gray-800 text-blue-600 dark:text-white"
+        class="overflow-hidden rounded-2xl border-2 border-gray-300/80 dark:border-slate-900 dark:hover:border-blue-600 bg-white dark:bg-neutral-950 transition-colors duration-200 focus-within:border-blue-600"
+      >
+        <h2 id="accordion-color-heading-1">
+          <button
+            type="button"
+            class="group flex w-full items-center justify-between border-b border-gray-200 dark:border-slate-900 bg-white dark:bg-neutral-950 px-6 py-5 text-left transition hover:bg-blue-50"
+            data-accordion-target="#accordion-color-body-1"
+            aria-expanded="true"
+            aria-controls="accordion-color-body-1"
+          >
+            <div class="flex items-center gap-3.5">
+              <div class="flex h-11 w-11 items-center justify-center rounded-lg bg-blue-600 text-white transition-colors">
+                <i class="bx bx-book-open text-2xl"></i>
+              </div>
+              <span class="text-lg font-bold text-slate-800 dark:text-gray-200 group-hover:text-blue-600">
+                Siapa itu <span class="text-blue-600">Riziq</span>?
+              </span>
+            </div>
+
+            <div class="flex h-9 w-9 items-center justify-center rounded-full bg-blue-50 dark:bg-slate-900 text-blue-600 group-hover:text-white transition-colors group-hover:bg-blue-600">
+              <i class="bx bx-chevron-down text-2xl" data-accordion-icon></i>
+            </div>
+          </button>
+        </h2>
+
+        <div
+          id="accordion-color-body-1"
+          class="hidden border-b border-gray-300/80 dark:border-slate-900"
+          aria-labelledby="accordion-color-heading-1"
+        >
+          <div class="px-6 pb-6 pt-2 text-base font-medium leading-relaxed text-slate-600 dark:text-gray-200">
+            Riziq adalah seorang anak kelahiran kota Samarinda, Kalimantan Timur.
+          </div>
+        </div>
+      </div>
+
+      <div
+        id="accordion-color-2"
+        data-accordion="collapse"
+        data-active-classes="bg-black/5 dark:bg-gray-800 text-blue-600 dark:text-white"
+        class="overflow-hidden rounded-2xl border-2 border-gray-300/80 dark:border-slate-900 dark:hover:border-blue-600 bg-white dark:bg-neutral-950 transition-colors duration-200 focus-within:border-blue-600"
+      >
+        <h2 id="accordion-color-heading-2">
+          <button
+            type="button"
+            class="group flex w-full items-center justify-between border-b border-gray-200 dark:border-slate-900 bg-white dark:bg-neutral-950 px-6 py-5 text-left transition hover:bg-blue-50"
+            data-accordion-target="#accordion-color-body-2"
+            aria-expanded="false"
+            aria-controls="accordion-color-body-2"
+          >
+            <div class="flex items-center gap-3.5">
+              <div class="flex h-11 w-11 items-center justify-center rounded-lg bg-blue-600 text-white transition-colors">
+                <i class="bx bx-time text-2xl"></i>
+              </div>
+              <span class="text-lg font-bold text-slate-800 dark:text-gray-200 group-hover:text-blue-600">
+                Berapa <span class="text-blue-600">Umurnya</span>?
+              </span>
+            </div>
+
+            <div class="flex h-9 w-9 items-center justify-center rounded-full bg-blue-50 dark:bg-slate-900 text-blue-600 group-hover:text-white transition-colors group-hover:bg-blue-600">
+              <i class="bx bx-chevron-down text-2xl" data-accordion-icon></i>
+            </div>
+          </button>
+        </h2>
+
+        <div
+          id="accordion-color-body-2"
+          class="hidden border-b border-gray-300/80 dark:border-slate-900"
+          aria-labelledby="accordion-color-heading-2"
+        >
+          <div class="px-6 pb-6 pt-2 text-base font-medium leading-relaxed text-slate-600 dark:text-gray-200">
+            Usia saya 17 tahun karena saya kelahiran desember 2008
+          </div>
+        </div>
+      </div>
+
+      <div
+        id="accordion-color-3"
+        data-accordion="collapse"
+        data-active-classes="bg-black/5 dark:bg-gray-800 text-blue-600 dark:text-white"
+        class="overflow-hidden rounded-2xl border-2 border-gray-300/80 dark:border-slate-900 dark:hover:border-blue-600 bg-white dark:bg-neutral-950 transition-colors duration-200 focus-within:border-blue-600"
+      >
+        <h2 id="accordion-color-heading-3">
+          <button
+            type="button"
+            class="group flex w-full items-center justify-between border-b border-gray-200 dark:border-slate-900 bg-white dark:bg-neutral-950 px-6 py-5 text-left transition hover:bg-blue-50"
+            data-accordion-target="#accordion-color-body-3"
+            aria-expanded="false"
+            aria-controls="accordion-color-body-3"
+          >
+            <div class="flex items-center gap-3.5">
+              <div class="flex h-11 w-11 items-center justify-center rounded-lg bg-blue-600 text-white transition-colors">
+                <i class="bx bx-map text-2xl"></i>
+              </div>
+              <span class="text-lg font-bold text-slate-800 dark:text-gray-200 group-hover:text-blue-600">
+                Dimana <span class="text-blue-600">Lokasinya</span>?
+              </span>
+            </div>
+
+            <div class="flex h-9 w-9 items-center justify-center rounded-full bg-blue-50 dark:bg-slate-900 text-blue-600 group-hover:text-white transition-colors group-hover:bg-blue-600">
+              <i class="bx bx-chevron-down text-2xl" data-accordion-icon></i>
+            </div>
+          </button>
+        </h2>
+
+        <div
+          id="accordion-color-body-3"
+          class="hidden border-b border-gray-300/80 dark:border-slate-900"
+          aria-labelledby="accordion-color-heading-3"
+        >
+          <div class="px-6 pb-6 pt-2 text-base leading-relaxed text-slate-600">
+            Saat ini berdomisili di wilayah Samarinda, Kalimantan Timur.
+          </div>
+        </div>
+      </div>
+
+    </div>
+    </section>
+
+    <section id="contact" class="w-full flex justify-center items-center h-screen max-w-7xl mx-auto">
+      <div class="text-center mt-16">
+          <h2 class="text-[clamp(2.5rem,5vw,4rem)] font-black text-slate-900 dark:text-gray-200 tracking-tighter uppercase mb-4">
+            Jika You <span class="text-[#2563eb]">Punya Ide.</span>
+          </h2>
+          <p class="text-slate-600 dark:text-gray-400 text-lg font-medium">
+            Just Call Me, Because I Always Ready.
+          </p>
+          <div id="IconSideBar" class="group flex justify-center items-center h-32 my-2 my-20 cursor-pointer">
+            <div id="ghost-perspective-container" class="w-32" style="perspective: 400px;">
+              <div id="ghost-card" class="w-full h-full transition-transform duration-100 ease-out" style="transform-style: preserve-3d;">
+                <svg id="ghost-svg" viewBox="0 0 500 600" width="100%" height="100%" style="overflow: visible;">
+                  <defs>
+                    <clipPath id="element_clip_hero"><rect width="500" height="600" x="0" y="0"></rect></clipPath>
+                  </defs>
+                  <g clip-path="url(#element_clip_hero)">
+                    <g transform="matrix(-1.4576, 0, 0, 1.4576, 265.367, 317.039)">
+                      <path fill="#2563eb" d="M124.872,-2.098 C121.933,-31.071 121.463,-58.981 113.863,-83.37 C81.313,-222.739 -107.797,-222.6 -145.633,-84.076 C-201.448,150.349 133.689,84.831 124.872,-2.098z"></path>
+                      <path fill="#2563eb" d="M-9.994,160.678 C7.798,54.302 -74.528,-129.561 -145.633,-84.076 C-151.149,-63.764 -172.644,34.713 -119.418,131.246 C-95.27,175.043 -27.933,217.214 -9.994,160.678z"></path>
+                      <path fill="#2563eb" d="M-9.994,160.677 C51.057,211.092 133.831,189.493 94.958,103.345 C94.958,103.345 29.176,-50.213 -20.944,-22.834 C-74.722,6.544 -64.237,96.151 -9.994,160.677z"></path>
+                      <path fill="#2563eb" d="M100.242,105.752 C100.242,105.757 100.242,105.736 100.242,105.736 C156.154,126.169 161.723,86.208 149.883,66.353 C112.421,3.534 128.201,-32.828 113.863,-83.37 C81.313,-222.739 -15.528,40.717 100.242,105.752z"></path>
+                    </g> 
+                    <g id="ghost-eyes" class="transition-transform duration-75 ease-out">
+                      <g transform="matrix(1.4576, 0, 0, 1.4576, 281.292, 263.3)">
+                        <path fill="#ffffff" d="M-18.456,-0.001 C-18.456,11.057 -16.138,29.607 -0.615,29.607 C-0.615,29.607 -0.612,29.607 -0.612,29.607 C11.327,29.607 18.456,18.54 18.456,-0.001 C18.456,-9.814 16.48,-17.707 12.741,-22.831 C9.459,-27.328 4.807,-29.607 -0.615,-29.607 C-6.037,-29.607 -10.3,-27.363 -13.28,-22.94 C-16.667,-17.913 -18.456,-9.98 -18.456,-0.001z"></path>
+                      </g>
+                      <g transform="matrix(1.4576, 0, 0, 1.4576, 347.189, 263.3)">
+                        <path fill="#ffffff" d="M-18.456,-0.001 C-18.456,11.057 -16.138,29.607 -0.615,29.607 C-0.615,29.607 -0.612,29.607 -0.612,29.607 C11.327,29.607 18.456,18.54 18.456,-0.001 C18.456,-9.814 16.48,-17.707 12.741,-22.831 C9.459,-27.328 4.807,-29.607 -0.615,-29.607 C-6.037,-29.607 -10.3,-27.363 -13.28,-22.94 C-16.667,-17.913 -18.456,-9.98 -18.456,-0.001z"></path>
+                      </g>
+                    </g>
+                  </g>
+                </svg>
+              </div>
+            </div>
+          </div>
+          <div class="flex justify-center items-center gap-4 p-6 rounded-2xl">
+            <a href="https://wa.me/083812510258" target="_blank" class="inline-flex items-center gap-3 px-6 py-3.5 bg-blue-600 hover:bg-blue-700 text-white font-bold text-base rounded-full transition-all duration-200 ease-in-out active:scale-95">
+              <i class="bx bxs-message-circle-reply"></i>
+              <span>Chat WhatsApp</span>
+            </a>
+            <a href="https://www.instagram.com/rzzq_az/" class="inline-flex items-center gap-3 px-6 py-3.5 text-gray-900 dark:text-gray-200 dark:border-slate-800 font-medium text-base rounded-full border-2 border-gray-200/80 transition-all duration-200 ease-in-out active:scale-95">
+              <i class="bx bx-send-alt-2"></i>
+              <span>Semua Kontak</span>
+            </a>
+        </div>       
+      </div>
+    </section>
+    
+    <section class="w-full max-w-7xl mx-auto"> 
+      <footer class="bg-neutral-primary-soft mt-36">
+          <div class="mx-auto w-full max-w-screen-xl p-4 py-6 lg:py-8">
+              <div class="md:flex md:justify-between">
+                <div class="mb-6 md:mb-0">
+                    <a href="https://flowbite.com/" class="flex items-center">
+                        <div id="IconSideBar" class="group flex justify-start items-center h-9 my-2 cursor-pointer translate-x-0 duration-[3s] transition-all ease-in-out">
+                          <svg class="group-hover:hidden" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 600" width="500" height="600" style="width: 100%; height: 100%;">
+                              <defs>
+                                  <clipPath id="element_clip">
+                                      <rect width="500" height="600" x="0" y="0"></rect>
+                                  </clipPath>
+                              </defs>
+                              <g clip-path="url(#element_clip)">
+                                  <g transform="matrix(-1.4576, 0, 0, 1.4576, 265.367, 317.039)">
+                                      <path fill="#2563eb" d="M124.872,-2.098 C121.933,-31.071 121.463,-58.981 113.863,-83.37 C81.313,-222.739 -107.797,-222.6 -145.633,-84.076 C-201.448,150.349 133.689,84.831 124.872,-2.098z"></path>
+                                      <path fill="#2563eb" d="M-9.994,160.678 C7.798,54.302 -74.528,-129.561 -145.633,-84.076 C-151.149,-63.764 -172.644,34.713 -119.418,131.246 C-95.27,175.043 -27.933,217.214 -9.994,160.678z"></path>
+                                      <path fill="#2563eb" d="M-9.994,160.677 C51.057,211.092 133.831,189.493 94.958,103.345 C94.958,103.345 29.176,-50.213 -20.944,-22.834 C-74.722,6.544 -64.237,96.151 -9.994,160.677z"></path>
+                                      <path fill="#2563eb" d="M100.242,105.752 C100.242,105.757 100.242,105.736 100.242,105.736 C156.154,126.169 161.723,86.208 149.883,66.353 C112.421,3.534 128.201,-32.828 113.863,-83.37 C81.313,-222.739 -15.528,40.717 100.242,105.752z"></path>
+                                  </g>
+                                  <g transform="matrix(1.4576, 0, 0, 1.4576, 281.292, 263.3)">
+                                      <path  ath fill="#ffffff" d="M-18.456,-0.001 C-18.456,11.057 -16.138,29.607 -0.615,29.607 C-0.615,29.607 -0.612,29.607 -0.612,29.607 C11.327,29.607 18.456,18.54 18.456,-0.001 C18.456,-9.814 16.48,-17.707 12.741,-22.831 C9.459,-27.328 4.807,-29.607 -0.615,-29.607 C-6.037,-29.607 -10.3,-27.363 -13.28,-22.94 C-16.667,-17.913 -18.456,-9.98 -18.456,-0.001z"></path>
+                                  </g>
+                                  <g transform="matrix(1.4576, 0, 0, 1.4576, 347.189, 263.3)">
+                                      <path fill="#ffffff" d="M-18.456,-0.001 C-18.456,11.057 -16.138,29.607 -0.615,29.607 C-0.615,29.607 -0.612,29.607 -0.612,29.607 C11.327,29.607 18.456,18.54 18.456,-0.001 C18.456,-9.814 16.48,-17.707 12.741,-22.831 C9.459,-27.328 4.807,-29.607 -0.615,-29.607 C-6.037,-29.607 -10.3,-27.363 -13.28,-22.94 C-16.667,-17.913 -18.456,-9.98 -18.456,-0.001z"></path>
+                                  </g>
+                              </g>
+                          </svg>
+                          <h1 class="flex font-black dark:text-gray-200 text-xl pl-4">
+                              Riziq <span class="text-primary">Dev</span>
+                          </h1>
+                      </div>
+                    </a>
+                </div>
+                <div class="grid grid-cols-2 gap-8 sm:gap-6 sm:grid-cols-3">
+                    <div>
+                        <h2 class="mb-6 text-sm font-semibold text-heading uppercase dark:text-gray-200">Resources</h2>
+                        <ul class="text-body font-medium">
+                            <li class="mb-4">
+                                <a href="https://flowbite.com/" class="hover:underline dark:text-gray-200">Flowbite</a>
+                            </li>
+                            <li>
+                                <a href="https://tailwindcss.com/" class="hover:underline dark:text-gray-200">Tailwind CSS</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h2 class="mb-6 text-sm font-semibold text-heading uppercase dark:text-gray-200">Follow us</h2>
+                        <ul class="text-body font-medium">
+                            <li class="mb-4">
+                                <a href="https://github.com/themesberg/flowbite" class="hover:underline dark:text-gray-200">Github</a>
+                            </li>
+                            <li>
+                                <a href="https://discord.gg/4eeurUVvTy" class="hover:underline dark:text-gray-200">Discord</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h2 class="mb-6 text-sm font-semibold text-heading uppercase dark:text-gray-200">Legal</h2>
+                        <ul class="text-body font-medium">
+                            <li class="mb-4">
+                                <a href="#" class="hover:underline dark:text-gray-200">Privacy Policy</a>
+                            </li>
+                            <li>
+                                <a href="#" class="hover:underline dark:text-gray-200">Terms &amp; Conditions</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-6 border-2 border-gray-200/80 dark:border-slate-900 dark:border-slate-900 sm:mx-auto lg:my-8" />
+            <div class="sm:flex sm:items-center sm:justify-between">
+                <span class="text-sm text-body sm:text-center dark:text-gray-200">© 2026 <a href="#home" class="hover:underline">RiziqDev™</a>. All Rights Reserved.
+                </span>
+                <div class="flex mt-4 sm:justify-center sm:mt-0">
+                  <a href="https://www.facebook.com/profile.php?id=61568324616355" class="text-body hover:text-heading dark:text-gray-200">
+                      <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M13.135 6H15V3h-1.865a4.147 4.147 0 0 0-4.142 4.142V9H7v3h2v9.938h3V12h2.021l.592-3H12V6.591A.6.6 0 0 1 12.592 6h.543Z" clip-rule="evenodd"/></svg>
+                      <span class="sr-only">Facebook page</span>
+                  </a>
+                  <a href="#" class="text-body hover:text-heading ms-5 dark:text-gray-200">
+                      <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M18.942 5.556a16.3 16.3 0 0 0-4.126-1.3 12.04 12.04 0 0 0-.529 1.1 15.175 15.175 0 0 0-4.573 0 11.586 11.586 0 0 0-.535-1.1 16.274 16.274 0 0 0-4.129 1.3 17.392 17.392 0 0 0-2.868 11.662 15.785 15.785 0 0 0 4.963 2.521c.41-.564.773-1.16 1.084-1.785a10.638 10.638 0 0 1-1.706-.83c.143-.106.283-.217.418-.331a11.664 11.664 0 0 0 10.118 0c.137.114.277.225.418.331-.544.328-1.116.606-1.71.832a12.58 12.58 0 0 0 1.084 1.785 16.46 16.46 0 0 0 5.064-2.595 17.286 17.286 0 0 0-2.973-11.59ZM8.678 14.813a1.94 1.94 0 0 1-1.8-2.045 1.93 1.93 0 0 1 1.8-2.047 1.918 1.918 0 0 1 1.8 2.047 1.929 1.929 0 0 1-1.8 2.045Zm6.644 0a1.94 1.94 0 0 1-1.8-2.045 1.93 1.93 0 0 1 1.8-2.047 1.919 1.919 0 0 1 1.8 2.047 1.93 1.93 0 0 1-1.8 2.045Z"/></svg>
+                      <span class="sr-only">Discord community</span>
+                  </a>
+                  <a href="#" class="text-body hover:text-heading ms-5 dark:text-gray-200">
+                    <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path d="M13.795 10.533 20.68 2h-3.073l-5.255 6.517L7.69 2H1l7.806 10.91L1.47 22h3.074l5.705-7.07L15.31 22H22l-8.205-11.467Zm-2.38 2.95L9.97 11.464 4.36 3.627h2.31l4.528 6.317 1.443 2.02 6.018 8.409h-2.31l-4.934-6.89Z"/></svg>
+                    <span class="sr-only">Twitter page</span>
+                  </a>
+                  <a href="https://github.com/riziqaz2008-rgb" class="text-body hover:text-heading ms-5 dark:text-gray-200">
+                      <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12.006 2a9.847 9.847 0 0 0-6.484 2.44 10.32 10.32 0 0 0-3.393 6.17 10.48 10.48 0 0 0 1.317 6.955 10.045 10.045 0 0 0 5.4 4.418c.504.095.683-.223.683-.494 0-.245-.01-1.052-.014-1.908-2.78.62-3.366-1.21-3.366-1.21a2.711 2.711 0 0 0-1.11-1.5c-.907-.637.07-.621.07-.621.317.044.62.163.885.346.266.183.487.426.647.71.135.253.318.476.538.655a2.079 2.079 0 0 0 2.37.196c.045-.52.27-1.006.635-1.37-2.219-.259-4.554-1.138-4.554-5.07a4.022 4.022 0 0 1 1.031-2.75 3.77 3.77 0 0 1 .096-2.713s.839-.275 2.749 1.05a9.26 9.26 0 0 1 5.004 0c1.906-1.325 2.74-1.05 2.74-1.05.37.858.406 1.828.101 2.713a4.017 4.017 0 0 1 1.029 2.75c0 3.939-2.339 4.805-4.564 5.058a2.471 2.471 0 0 1 .679 1.897c0 1.372-.012 2.477-.012 2.814 0 .272.18.592.687.492a10.05 10.05 0 0 0 5.388-4.421 10.473 10.473 0 0 0 1.313-6.948 10.32 10.32 0 0 0-3.39-6.165A9.847 9.847 0 0 0 12.007 2Z" clip-rule="evenodd"/></svg>
+                      <span class="sr-only">GitHub account</span>
+                  </a>
+                  <a href="" class="text-body hover:text-heading ms-5 dark:text-gray-200">
+                      <svg class="w-5 h-5" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2a10 10 0 1 0 10 10A10.009 10.009 0 0 0 12 2Zm6.613 4.614a8.523 8.523 0 0 1 1.93 5.32 20.093 20.093 0 0 0-5.949-.274c-.059-.149-.122-.292-.184-.441a23.879 23.879 0 0 0-.566-1.239 11.41 11.41 0 0 0 4.769-3.366ZM10 3.707a8.82 8.82 0 0 1 2-.238 8.5 8.5 0 0 1 5.664 2.152 9.608 9.608 0 0 1-4.476 3.087A45.755 45.755 0 0 0 10 3.707Zm-6.358 6.555a8.57 8.57 0 0 1 4.73-5.981 53.99 53.99 0 0 1 3.168 4.941 32.078 32.078 0 0 1-7.9 1.04h.002Zm2.01 7.46a8.51 8.51 0 0 1-2.2-5.707v-.262a31.641 31.641 0 0 0 8.777-1.219c.243.477.477.964.692 1.449-.114.032-.227.067-.336.1a13.569 13.569 0 0 0-6.942 5.636l.009.003ZM12 20.556a8.508 8.508 0 0 1-5.243-1.8 11.717 11.717 0 0 1 6.7-5.332.509.509 0 0 1 .055-.02 35.65 35.65 0 0 1 1.819 6.476 8.476 8.476 0 0 1-3.331.676Zm4.772-1.462A37.232 37.232 0 0 0 15.113 13a12.513 12.513 0 0 1 5.321.364 8.56 8.56 0 0 1-3.66 5.73h-.002Z" clip-rule="evenodd"/></svg>
+                      <span class="sr-only">Dribbble account</span>
+                  </a>
+                </div>
+            </div>
+          </div>
+      </footer>
+    </section>
+    
+    <section>
+      <div class="fixed bottom-10 right-10 z-50">
+        <div class="relative flex items-center justify-center">  
+          <span class="absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75 animate-ping"></span>
+          <a href="ai.html" id="openModalBtn" class="relative w-fit px-6 p-5 bg-blue-600 hover:bg-blue-500 rounded-full shadow-lg shadow-blue-500/50 transition-transform active:scale-95">
+            <i class="bx bxs-robot text-2xl text-white"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+    <script src="script.js"></script>
+      <script type="module">
+        import { animate, scroll, inView } from "https://cdn.jsdelivr.net/npm/motion@latest/+esm";
+        scroll(
+            animate("#progressBar", { scaleX: [0, 1] }, { ease: "linear" })
+        );
+      </script>
+    </body>
+</html>
