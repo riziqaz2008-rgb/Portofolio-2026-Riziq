@@ -193,7 +193,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   if (splashScreen && greetingElement) {
     const greetings = [
-      { text: "Hello", emoji: "👋", color: "text-blue-500" },
+      { text: "Hello", emoji: "👋", color: "text-[#424ccc]" },
       { text: "Halo", emoji: "✨", color: "text-red-500" },
       { text: "こんにちは <span class='text-2xl md:text-3xl opacity-75 font-semibold ml-1'>(Konnichiwa)</span>", emoji: "🌸", color: "text-pink-500" },
       { text: "你好 <span class='text-2xl md:text-3xl opacity-75 font-semibold ml-1'>(Ni Hao)</span>", emoji: "🏮", color: "text-orange-500" },
@@ -248,7 +248,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
       for (let i = 0; i < cols * rows; i++) {
         const cell = document.createElement('div');
-        cell.className = 'w-11 h-11 border-r border-b border-gray-100 dark:border-slate-900 bg-transparent transition-colors duration-[800ms] ease-out hover:bg-blue-600 hover:duration-0';
+        cell.className = 'w-11 h-11 border-r border-b border-gray-100 dark:border-slate-900 bg-transparent transition-colors duration-[800ms] ease-out hover:bg-[#424ccc] hover:duration-0';
         fragment.appendChild(cell);
       }
       cellsContainer.appendChild(fragment);
@@ -507,11 +507,11 @@ const translations = {
     qa_title_1: "Informasi",
     qa_title_2: " & QNA.",
     qa_subtitle: "Dapatkan informasi inti serta QNA tentang pertanyaan umum.",
-    qa_q1_title: "Siapa itu <span class='text-blue-600'>Riziq</span>?",
+    qa_q1_title: "Siapa itu <span class='text-[#424ccc]'>Riziq</span>?",
     qa_q1_ans: "Riziq adalah seorang anak kelahiran kota Samarinda, Kalimantan Timur.",
-    qa_q2_title: "Berapa <span class='text-blue-600'>Umurnya</span>?",
+    qa_q2_title: "Berapa <span class='text-[#424ccc]'>Umurnya</span>?",
     qa_q2_ans: "Usia saya 17 tahun karena saya kelahiran desember 2008.",
-    qa_q3_title: "Dimana <span class='text-blue-600'>Lokasinya</span>?",
+    qa_q3_title: "Dimana <span class='text-[#424ccc]'>Lokasinya</span>?",
     qa_q3_ans: "Saat ini berdomisili di wilayah Samarinda, Kalimantan Timur.",
 
     contact_title_1: "Jika You",
@@ -598,11 +598,11 @@ const translations = {
     qa_title_1: "Information",
     qa_title_2: " & Q&A.",
     qa_subtitle: "Get core information and answers to frequently asked questions.",
-    qa_q1_title: "Who is <span class='text-blue-600'>Riziq</span>?",
+    qa_q1_title: "Who is <span class='text-[#424ccc]'>Riziq</span>?",
     qa_q1_ans: "Riziq is a native of Samarinda City, East Kalimantan.",
-    qa_q2_title: "How old <span class='text-blue-600'>is he</span>?",
+    qa_q2_title: "How old <span class='text-[#424ccc]'>is he</span>?",
     qa_q2_ans: "I am 17 years old, born in December 2008.",
-    qa_q3_title: "Where is the <span class='text-blue-600'>location</span>?",
+    qa_q3_title: "Where is the <span class='text-[#424ccc]'>location</span>?",
     qa_q3_ans: "Currently based in Samarinda, East Kalimantan.",
 
     contact_title_1: "If You Have",
@@ -677,10 +677,10 @@ document.addEventListener('DOMContentLoaded', () => {
     const langIconDesktop = document.getElementById('langIconDesktop');
     if (langIconDesktop) {
       if (lang === 'en') {
-        langIconDesktop.classList.add('text-blue-600', 'dark:text-blue-500');
+        langIconDesktop.classList.add('text-[#424ccc]', 'dark:text-[#424ccc]');
         langIconDesktop.classList.remove('text-gray-700', 'dark:text-slate-200');
       } else {
-        langIconDesktop.classList.remove('text-blue-600', 'dark:text-blue-500');
+        langIconDesktop.classList.remove('text-[#424ccc]', 'dark:text-[#424ccc]');
         langIconDesktop.classList.add('text-gray-700', 'dark:text-slate-200');
       }
     }
@@ -705,12 +705,12 @@ document.addEventListener('DOMContentLoaded', () => {
   navLinks.forEach(link => {
     link.addEventListener('click', function() {
       navLinks.forEach(item => {
-        item.classList.remove('text-blue-600', 'dark:text-blue-600');
+        item.classList.remove('text-[#424ccc]', 'dark:text-[#424ccc]');
         item.classList.add('text-gray-900', 'dark:text-slate-200');
       });
 
       this.classList.remove('text-gray-900', 'dark:text-slate-200');
-      this.classList.add('text-blue-600', 'dark:text-blue-600');
+      this.classList.add('text-[#424ccc]', 'dark:text-[#424ccc]');
     });
   });
 });
